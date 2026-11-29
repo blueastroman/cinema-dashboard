@@ -3229,7 +3229,7 @@
   },
   "fiddler on the roof|1971": {
     "imdbID": "tt0067093",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Fiddler on the Roof",
     "year": "1971"
   },
@@ -4312,6 +4312,12 @@
     "source": "exact_year",
     "title": "Holy Motors",
     "year": "2012"
+  },
+  "home alone|2025": {
+    "imdbID": "tt36471409",
+    "source": "exact_year",
+    "title": "Home Alone",
+    "year": "2025"
   },
   "honeycomb|1969": {
     "imdbID": "tt0064620",
@@ -6880,6 +6886,12 @@
     "source": "exact_year",
     "title": "Paradise Lost",
     "year": "2026"
+  },
+  "paradox on 72nd street|1982": {
+    "imdbID": "tt6362086",
+    "source": "exact",
+    "title": "Paradox on 72nd Street",
+    "year": "1982"
   },
   "paranoid park|2007": {
     "imdbID": "tt0842929",
