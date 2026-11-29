@@ -3612,7 +3612,11 @@
   "tt0067093": {
     "verdict": "DEPENDS",
     "reason": "Worth it if you can handle three hours and have never seen it theatrically. The musical numbers gain power on a big screen but the runtime tests patience.",
-    "generated_at": "2026-05-27T16:07:46.447362"
+    "generated_at": "2026-11-29T20:03:57.954877",
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "2026-09-29-grounded-short-reviews",
+    "cache_schema_version": 2,
+    "source_hash": "e2d47c224f65356489aee66d84402c536578da27fb69c35b5d9d15e54519cee5"
   },
   "tt32338122": {
     "verdict": "SKIP",
