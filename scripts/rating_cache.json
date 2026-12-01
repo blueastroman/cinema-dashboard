@@ -4907,6 +4907,12 @@
     "title": "Juice",
     "year": "1992"
   },
+  "jumanji: open world|2026": {
+    "imdbID": "tt26735127",
+    "source": "exact_year",
+    "title": "Jumanji: Open World",
+    "year": "2026"
+  },
   "jurassic park|1993": {
     "imdbID": "tt0107290",
     "source": "exact",
@@ -5605,7 +5611,7 @@
   },
   "mandy|2018": {
     "imdbID": "tt6998518",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Mandy",
     "year": "2018"
   },
@@ -5860,6 +5866,12 @@
     "source": "exact",
     "title": "Minotaur",
     "year": "2006"
+  },
+  "minotaur|2026": {
+    "imdbID": "tt37118301",
+    "source": "exact_year",
+    "title": "Minotaur",
+    "year": "2026"
   },
   "miracle in harlem|1948": {
     "imdbID": "tt0040593",
@@ -7313,6 +7325,12 @@
     "title": "Prison on Fire",
     "year": "1987"
   },
+  "project hail mary|2026": {
+    "imdbID": "tt12042730",
+    "source": "override",
+    "title": "Project Hail Mary",
+    "year": "2026"
+  },
   "psycho ii|1983": {
     "imdbID": "tt0086154",
     "source": "exact",
@@ -7990,6 +8008,12 @@
     "source": "exact_year",
     "title": "Seventeen World Tour (New_)",
     "year": "2026"
+  },
+  "sex wish|1976": {
+    "imdbID": "tt0158940",
+    "source": "exact",
+    "title": "Sex Wish",
+    "year": "1976"
   },
   "sex, lies, and videotape|1989": {
     "imdbID": "tt0098724",
@@ -10847,6 +10871,12 @@
     "title": "The Texas Chain Saw Massacre",
     "year": "1974"
   },
+  "the texas chainsaw massacre|2003": {
+    "imdbID": "tt0324216",
+    "source": "exact",
+    "title": "The Texas Chainsaw Massacre",
+    "year": "2003"
+  },
   "the thin man|1934": {
     "imdbID": "tt0025878",
     "source": "exact",
@@ -11195,6 +11225,12 @@
     "title": "Thiiird",
     "year": "2023"
   },
+  "third avenue: only the strong survive|1980": {
+    "imdbID": "tt6529872",
+    "source": "exact",
+    "title": "Third Avenue: Only the Strong Survive",
+    "year": "1980"
+  },
   "this is england|2007": {
     "imdbID": "tt0480025",
     "source": "exact",
@@ -11332,6 +11368,12 @@
     "source": "exact",
     "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
     "year": "1995"
+  },
+  "tokyo godfathers|2003": {
+    "imdbID": "tt0388473",
+    "source": "exact",
+    "title": "Tokyo Godfathers",
+    "year": "2003"
   },
   "tokyo pop|1988": {
     "imdbID": "tt0096281",
