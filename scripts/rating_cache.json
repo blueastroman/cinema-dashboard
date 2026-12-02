@@ -455,6 +455,12 @@
     "title": "Agora",
     "year": "2026"
   },
+  "air mail|1932": {
+    "imdbID": "tt0022615",
+    "source": "exact",
+    "title": "Air Mail",
+    "year": "1932"
+  },
   "akira|1988": {
     "imdbID": "tt0094625",
     "source": "exact",
@@ -1331,6 +1337,12 @@
     "title": "Blue Is the Warmest Colour",
     "year": "2013"
   },
+  "blue ruin|2014": {
+    "imdbID": "tt2359024",
+    "source": "exact_year",
+    "title": "Blue Ruin",
+    "year": "2014"
+  },
   "blue velvet": {
     "imdbID": "tt0090756",
     "source": "exact",
@@ -1822,6 +1834,12 @@
     "source": "exact_year",
     "title": "Christmas at the Kringles",
     "year": "2026"
+  },
+  "christmas in connecticut|1945": {
+    "imdbID": "tt0037595",
+    "source": "exact",
+    "title": "Christmas in Connecticut",
+    "year": "1945"
   },
   "chronicle of anna magdalena bach|1968": {
     "imdbID": "tt0062804",
@@ -2854,6 +2872,12 @@
     "source": "exact",
     "title": "Edward Scissorhands",
     "year": "1990"
+  },
+  "eetha|2026": {
+    "imdbID": "tt38840418",
+    "source": "exact_year",
+    "title": "Eetha",
+    "year": "2026"
   },
   "eight men out|1988": {
     "imdbID": "tt0095082",
@@ -4859,6 +4883,18 @@
     "title": "Jinsei",
     "year": "2026"
   },
+  "joan of arc at the stake|1954": {
+    "imdbID": "tt0047026",
+    "source": "exact_year",
+    "title": "Joan of Arc at the Stake",
+    "year": "1954"
+  },
+  "joan of arc|1948": {
+    "imdbID": "tt0040491",
+    "source": "exact_year",
+    "title": "Joan of Arc",
+    "year": "1948"
+  },
   "john wick|2014": {
     "imdbID": "tt2911666",
     "source": "exact_year",
@@ -5350,6 +5386,12 @@
     "source": "exact",
     "title": "Little Shop of Horrors",
     "year": "1986"
+  },
+  "little women|2019": {
+    "imdbID": "tt3281548",
+    "source": "exact",
+    "title": "Little Women",
+    "year": "2019"
   },
   "living the land|2025": {
     "imdbID": "tt32110302",
@@ -6100,6 +6142,12 @@
     "source": "exact",
     "title": "Muppet Treasure Island",
     "year": "1996"
+  },
+  "murder party|2007": {
+    "imdbID": "tt0878695",
+    "source": "exact_year",
+    "title": "Murder Party",
+    "year": "2007"
   },
   "museum hours|2012": {
     "imdbID": "tt2268732",
@@ -7198,6 +7246,12 @@
     "source": "exact",
     "title": "Ponyo",
     "year": "2008"
+  },
+  "popiwa|2026": {
+    "imdbID": "tt11839518",
+    "source": "exact_year",
+    "title": "Popiwa",
+    "year": "2026"
   },
   "popstar: never stop never stopping|2016": {
     "imdbID": "tt3960412",
@@ -8993,6 +9047,12 @@
     "title": "The Beast",
     "year": "2026"
   },
+  "the bells of st. mary's|1945": {
+    "imdbID": "tt0037536",
+    "source": "search",
+    "title": "The Bells of St. Mary's",
+    "year": "1945"
+  },
   "the bend in the river|2025": {
     "imdbID": "tt37969239",
     "source": "exact",
@@ -9587,11 +9647,23 @@
     "title": "The Foul King",
     "year": "2000"
   },
+  "the fox|2025": {
+    "imdbID": "tt12525406",
+    "source": "exact_year",
+    "title": "The Fox",
+    "year": "2025"
+  },
   "the french connection|1971": {
     "imdbID": "tt0067116",
     "source": "exact_year",
     "title": "The French Connection",
     "year": "1971"
+  },
+  "the friend's house is here|2026": {
+    "imdbID": "tt38980819",
+    "source": "exact_year",
+    "title": "The Friend's House Is Here",
+    "year": "2026"
   },
   "the furious|2026": {
     "imdbID": "tt33311069",
@@ -9964,6 +10036,12 @@
     "source": "exact",
     "title": "The Killing of a Sacred Deer",
     "year": "2017"
+  },
+  "the king of kings|2025": {
+    "imdbID": "tt7967302",
+    "source": "exact_year",
+    "title": "The King of Kings",
+    "year": "2025"
   },
   "the kingdom|2007": {
     "imdbID": "tt0431197",
@@ -11765,6 +11843,12 @@
     "title": "Union County",
     "year": "2026"
   },
+  "union town|2026": {
+    "imdbID": "tt40792103",
+    "source": "exact",
+    "title": "Union Town",
+    "year": "2026"
+  },
   "universal soldier|1992": {
     "imdbID": "tt0105698",
     "source": "exact",
@@ -11927,6 +12011,12 @@
     "title": "Virgina",
     "year": "1991"
   },
+  "viva italia!|1977": {
+    "imdbID": "tt0078012",
+    "source": "exact",
+    "title": "Viva Italia!",
+    "year": "1977"
+  },
   "vive l'amour|1994": {
     "imdbID": "tt0109066",
     "source": "exact_year",
@@ -11938,6 +12028,12 @@
     "source": "exact_year",
     "title": "Volver",
     "year": "2006"
+  },
+  "vrushakarma|2026": {
+    "imdbID": "tt28666886",
+    "source": "exact_year",
+    "title": "Vrushakarma",
+    "year": "2026"
   },
   "waitress!|1982": {
     "imdbID": "tt0083312",
