@@ -23,6 +23,12 @@
     "title": "10 Rillington Place",
     "year": "1971"
   },
+  "101 dalmatians|1996": {
+    "imdbID": "tt0115433",
+    "source": "exact",
+    "title": "101 Dalmatians",
+    "year": "1996"
+  },
   "12 monkeys|1995": {
     "imdbID": "tt0114746",
     "source": "exact",
@@ -172,12 +178,6 @@
     "source": "exact_year",
     "title": "A Fistful of Dollars",
     "year": "1967"
-  },
-  "a fox under a pink moon|2022": {
-    "imdbID": "tt18163224",
-    "source": "exact",
-    "title": "A Fox Under a Pink Moon",
-    "year": "2022"
   },
   "a generation|1955": {
     "imdbID": "tt0048500",
@@ -856,6 +856,12 @@
     "source": "exact",
     "title": "Ashes and Diamonds",
     "year": "1961"
+  },
+  "assault on precinct 13|2005": {
+    "imdbID": "tt0398712",
+    "source": "exact",
+    "title": "Assault on Precinct 13",
+    "year": "2005"
   },
   "at grayson manor|2025": {
     "imdbID": "tt32767134",
@@ -2530,6 +2536,12 @@
     "source": "exact_year",
     "title": "Diary of a Chambermaid",
     "year": "1964"
+  },
+  "die hard with a vengeance|1995": {
+    "imdbID": "tt0112864",
+    "source": "exact",
+    "title": "Die Hard with a Vengeance",
+    "year": "1995"
   },
   "die hard|1988": {
     "imdbID": "tt0095016",
@@ -4945,7 +4957,7 @@
   },
   "josephine|1978": {
     "imdbID": "tt0078840",
-    "source": "exact",
+    "source": "exact_year",
     "title": "Josephine",
     "year": "1978"
   },
@@ -5155,7 +5167,7 @@
   },
   "la fanciulla del west|1991": {
     "imdbID": "tt0255160",
-    "source": "exact",
+    "source": "exact_year",
     "title": "La fanciulla del West",
     "year": "1991"
   },
@@ -6065,6 +6077,12 @@
     "title": "Monty Python and the Holy Grail",
     "year": "1975"
   },
+  "moolaadé|2003": {
+    "imdbID": "tt0416991",
+    "source": "exact",
+    "title": "Moolaadé",
+    "year": "2003"
+  },
   "moonlight|2016": {
     "imdbID": "tt4975722",
     "source": "exact",
@@ -6503,6 +6521,12 @@
     "title": "No End",
     "year": "1985"
   },
+  "no home movie|2015": {
+    "imdbID": "tt4881016",
+    "source": "exact",
+    "title": "No Home Movie",
+    "year": "2015"
+  },
   "no more excuses|1968": {
     "imdbID": "tt0251300",
     "source": "exact",
@@ -6817,7 +6841,7 @@
   },
   "otello|1986": {
     "imdbID": "tt0091699",
-    "source": "exact",
+    "source": "exact_year",
     "title": "Otello",
     "year": "1986"
   },
@@ -6988,6 +7012,12 @@
     "source": "exact",
     "title": "Paranoid Park",
     "year": "2007"
+  },
+  "parasite|2019": {
+    "imdbID": "tt6751668",
+    "source": "exact",
+    "title": "Parasite",
+    "year": "2019"
   },
   "parasomnia|2008": {
     "imdbID": "tt0922547",
@@ -8345,6 +8375,12 @@
     "title": "Snake Eyes",
     "year": "1998"
   },
+  "snowpiercer|2014": {
+    "imdbID": "tt1706620",
+    "source": "exact",
+    "title": "Snowpiercer",
+    "year": "2014"
+  },
   "so this is new york|1948": {
     "imdbID": "tt0040810",
     "source": "exact_year",
@@ -8801,6 +8837,12 @@
     "title": "Sympathy for Mr. Vengeance",
     "year": "2002"
   },
+  "tabu: a story of the south seas|1931": {
+    "imdbID": "tt0022458",
+    "source": "exact",
+    "title": "Tabu: A Story of the South Seas",
+    "year": "1931"
+  },
   "take care of my cat|2001": {
     "imdbID": "tt0296658",
     "source": "exact",
@@ -8968,6 +9010,12 @@
     "source": "exact",
     "title": "Terror Firmer",
     "year": "1999"
+  },
+  "testament of orpheus|1960": {
+    "imdbID": "tt0054377",
+    "source": "exact",
+    "title": "Testament of Orpheus",
+    "year": "1960"
   },
   "tetro|2009": {
     "imdbID": "tt0964185",
@@ -10979,6 +11027,12 @@
     "title": "The Sun Never Sets",
     "year": "2026"
   },
+  "the sword in the stone|1964": {
+    "imdbID": "tt0057546",
+    "source": "exact",
+    "title": "The Sword in the Stone",
+    "year": "1964"
+  },
   "the taking of pelham 123|2009": {
     "imdbID": "tt1111422",
     "source": "exact",
@@ -11440,12 +11494,6 @@
     "source": "exact_year",
     "title": "Thunder Alley",
     "year": "1967"
-  },
-  "tickets|2005": {
-    "imdbID": "tt0418239",
-    "source": "exact",
-    "title": "Tickets",
-    "year": "2005"
   },
   "ticks|1993": {
     "imdbID": "tt0108339",
@@ -12412,6 +12460,12 @@
     "source": "exact",
     "title": "Wives: Ten Years After",
     "year": "1985"
+  },
+  "wizards|1977": {
+    "imdbID": "tt0076929",
+    "source": "exact",
+    "title": "Wizards",
+    "year": "1977"
   },
   "wolf children|2012": {
     "imdbID": "tt2140203",
