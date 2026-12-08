@@ -179,6 +179,12 @@
     "title": "A Fistful of Dollars",
     "year": "1967"
   },
+  "a fox under a pink moon|2022": {
+    "imdbID": "tt18163224",
+    "source": "exact_year",
+    "title": "A Fox Under a Pink Moon",
+    "year": "2022"
+  },
   "a generation|1955": {
     "imdbID": "tt0048500",
     "source": "exact_year",
@@ -1258,6 +1264,12 @@
     "source": "exact_year",
     "title": "Black Angel",
     "year": "1946"
+  },
+  "black christmas|1974": {
+    "imdbID": "tt0071222",
+    "source": "exact",
+    "title": "Black Christmas",
+    "year": "1974"
   },
   "black girl|1966": {
     "imdbID": "tt0060758",
@@ -4229,6 +4241,12 @@
     "title": "Heat",
     "year": "1995"
   },
+  "heat|2026": {
+    "imdbID": "tt41743319",
+    "source": "exact_year",
+    "title": "Heat",
+    "year": "2026"
+  },
   "heaven can wait|1943": {
     "imdbID": "tt0035979",
     "source": "exact_year",
@@ -4613,6 +4631,12 @@
     "title": "Ikiru",
     "year": "1956"
   },
+  "il posto|1961": {
+    "imdbID": "tt0055320",
+    "source": "exact_year",
+    "title": "Il posto",
+    "year": "1961"
+  },
   "images|1972": {
     "imdbID": "tt0068732",
     "source": "exact_year",
@@ -4882,6 +4906,12 @@
     "source": "exact",
     "title": "Jaws",
     "year": "1975"
+  },
+  "jean-michel basquiat|2026": {
+    "imdbID": "tt36957857",
+    "source": "exact",
+    "title": "Jean-Michel Basquiat",
+    "year": "2026"
   },
   "jeepers creepers|2001": {
     "imdbID": "tt0263488",
@@ -7003,7 +7033,7 @@
   },
   "paradox on 72nd street|1982": {
     "imdbID": "tt6362086",
-    "source": "exact",
+    "source": "exact_year",
     "title": "Paradox on 72nd Street",
     "year": "1982"
   },
@@ -10325,6 +10355,12 @@
     "title": "The Magic Faraway Tree",
     "year": "2026"
   },
+  "the magician|2025": {
+    "imdbID": "tt37541426",
+    "source": "exact_year",
+    "title": "The Magician",
+    "year": "2025"
+  },
   "the magnificent ambersons|1942": {
     "imdbID": "tt0035015",
     "source": "exact_year",
@@ -10551,6 +10587,12 @@
     "imdbID": "tt36482679",
     "source": "exact_year",
     "title": "The Only Living Pickpocket in New York",
+    "year": "2026"
+  },
+  "the orbit of minor satellites|2026": {
+    "imdbID": "tt42819456",
+    "source": "exact_year",
+    "title": "The Orbit of Minor Satellites",
     "year": "2026"
   },
   "the others|2001": {
@@ -11051,6 +11093,12 @@
     "title": "The Taste of Tea",
     "year": "2004"
   },
+  "the tempest|2010": {
+    "imdbID": "tt1274300",
+    "source": "exact",
+    "title": "The Tempest",
+    "year": "2010"
+  },
   "the terminator|1984": {
     "imdbID": "tt0088247",
     "source": "exact",
@@ -11494,6 +11542,12 @@
     "source": "exact_year",
     "title": "Thunder Alley",
     "year": "1967"
+  },
+  "tickets|2005": {
+    "imdbID": "tt0418239",
+    "source": "exact_year",
+    "title": "Tickets",
+    "year": "2005"
   },
   "ticks|1993": {
     "imdbID": "tt0108339",
@@ -11953,7 +12007,7 @@
   },
   "union town|2026": {
     "imdbID": "tt40792103",
-    "source": "exact",
+    "source": "exact_year",
     "title": "Union Town",
     "year": "2026"
   },
