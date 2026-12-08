@@ -9997,7 +9997,7 @@
   },
   "the holiday|2006": {
     "imdbID": "tt0457939",
-    "source": "exact_year",
+    "source": "search",
     "title": "The Holiday",
     "year": "2006"
   },
@@ -10619,6 +10619,12 @@
     "title": "The Outwaters",
     "year": "2022"
   },
+  "the oyster princess|1919": {
+    "imdbID": "tt0009893",
+    "source": "exact_year",
+    "title": "The Oyster Princess",
+    "year": "1919"
+  },
   "the panic in needle park|1971": {
     "imdbID": "tt0067549",
     "source": "exact",
@@ -10636,6 +10642,12 @@
     "source": "exact",
     "title": "The Parallax View",
     "year": "1974"
+  },
+  "the parent trap|1998": {
+    "imdbID": "tt0120783",
+    "source": "exact_year",
+    "title": "The Parent Trap",
+    "year": "1998"
   },
   "the people under the stairs|1991": {
     "imdbID": "tt0105121",
@@ -10990,6 +11002,12 @@
     "source": "exact",
     "title": "The Souvenir",
     "year": "2019"
+  },
+  "the spiral|1978": {
+    "imdbID": "tt0078310",
+    "source": "search",
+    "title": "The Spiral",
+    "year": "1978"
   },
   "the spongebob movie: search for squarepants|2025": {
     "imdbID": "tt23572848",
