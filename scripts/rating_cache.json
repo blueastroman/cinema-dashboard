@@ -95,6 +95,12 @@
     "title": "42",
     "year": "2013"
   },
+  "48 hrs.|1982": {
+    "imdbID": "tt0083511",
+    "source": "exact_year",
+    "title": "48 Hrs.",
+    "year": "1982"
+  },
   "5 centimeters per second|2007": {
     "imdbID": "tt0983213",
     "source": "exact",
@@ -220,6 +226,12 @@
     "source": "exact",
     "title": "A Man of His Time",
     "year": "2026"
+  },
+  "a man vanishes|1967": {
+    "imdbID": "tt0062043",
+    "source": "exact",
+    "title": "A Man Vanishes",
+    "year": "1967"
   },
   "a man walks down the street|2025": {
     "imdbID": "tt33502346",
@@ -520,6 +532,12 @@
     "source": "exact",
     "title": "Aliens",
     "year": "1986"
+  },
+  "alien|1979": {
+    "imdbID": "tt0078748",
+    "source": "exact_year",
+    "title": "Alien",
+    "year": "1979"
   },
   "alien³|1992": {
     "imdbID": "tt0103644",
@@ -2711,6 +2729,12 @@
     "title": "Dr. Jack",
     "year": "1922"
   },
+  "dr. akagi|1998": {
+    "imdbID": "tt0155796",
+    "source": "exact",
+    "title": "Dr. Akagi",
+    "year": "1998"
+  },
   "dr. strangelove|2012": {
     "imdbID": "tt8207486",
     "source": "exact",
@@ -3016,6 +3040,12 @@
     "source": "exact",
     "title": "End of the Century: The Story of the Ramones",
     "year": "2003"
+  },
+  "endless desire|1958": {
+    "imdbID": "tt0051704",
+    "source": "exact",
+    "title": "Endless Desire",
+    "year": "1958"
   },
   "ene repeat|2026": {
     "imdbID": "tt37501891",
@@ -3977,6 +4007,12 @@
     "title": "Gremlins 2: The New Batch",
     "year": "1990"
   },
+  "gremlins|1984": {
+    "imdbID": "tt0087363",
+    "source": "exact",
+    "title": "Gremlins",
+    "year": "1984"
+  },
   "gremlins|2025": {
     "imdbID": "tt36751695",
     "source": "exact_year",
@@ -4126,6 +4162,12 @@
     "source": "exact",
     "title": "Happy Together",
     "year": "1997"
+  },
+  "hard times|1975": {
+    "imdbID": "tt0073092",
+    "source": "exact_year",
+    "title": "Hard Times",
+    "year": "1975"
   },
   "harold and maude|1971": {
     "imdbID": "tt0067185",
@@ -4751,6 +4793,12 @@
     "title": "Instructions Not Included",
     "year": "2013"
   },
+  "intentions of murder|1964": {
+    "imdbID": "tt0057829",
+    "source": "exact",
+    "title": "Intentions of Murder",
+    "year": "1964"
+  },
   "interstellar|2014": {
     "imdbID": "tt0816692",
     "source": "exact",
@@ -4979,6 +5027,12 @@
     "title": "Johnny Guitar",
     "year": "1954"
   },
+  "johnny handsome|1989": {
+    "imdbID": "tt0097626",
+    "source": "exact_year",
+    "title": "Johnny Handsome",
+    "year": "1989"
+  },
   "jonah who will be 25 in the year 2000|1976": {
     "imdbID": "tt0074718",
     "source": "exact",
@@ -5050,6 +5104,12 @@
     "source": "exact",
     "title": "Kangaroo Island",
     "year": "2024"
+  },
+  "karayuki-san|1975": {
+    "imdbID": "tt0073226",
+    "source": "exact",
+    "title": "Karayuki-san",
+    "year": "1975"
   },
   "keane|2004": {
     "imdbID": "tt0420291",
@@ -5423,6 +5483,12 @@
     "title": "Lightning Bug",
     "year": "2004"
   },
+  "lights of night|2017": {
+    "imdbID": "tt32394716",
+    "source": "search",
+    "title": "Lights of Last Night",
+    "year": "2017"
+  },
   "linda linda linda|2005": {
     "imdbID": "tt0468795",
     "source": "exact_year",
@@ -5458,12 +5524,6 @@
     "source": "exact",
     "title": "Little Shop of Horrors",
     "year": "1986"
-  },
-  "little women|2019": {
-    "imdbID": "tt3281548",
-    "source": "exact",
-    "title": "Little Women",
-    "year": "2019"
   },
   "living the land|2025": {
     "imdbID": "tt32110302",
@@ -7211,6 +7271,12 @@
     "title": "Pickup on South Street",
     "year": "1953"
   },
+  "pigs and battleships|1961": {
+    "imdbID": "tt0054709",
+    "source": "exact",
+    "title": "Pigs and Battleships",
+    "year": "1961"
+  },
   "pillion": {
     "imdbID": "tt32321317",
     "source": "exact",
@@ -7469,6 +7535,12 @@
     "title": "Prison on Fire",
     "year": "1987"
   },
+  "profound desires of the gods|1968": {
+    "imdbID": "tt0063173",
+    "source": "exact",
+    "title": "Profound Desires of the Gods",
+    "year": "1968"
+  },
   "project hail mary|2026": {
     "imdbID": "tt12042730",
     "source": "override",
@@ -7678,6 +7750,12 @@
     "source": "exact",
     "title": "Red Flag",
     "year": "2012"
+  },
+  "red heat|1988": {
+    "imdbID": "tt0095963",
+    "source": "exact_year",
+    "title": "Red Heat",
+    "year": "1988"
   },
   "red snow|2021": {
     "imdbID": "tt12059016",
@@ -8489,6 +8567,12 @@
     "title": "Souls of Sin",
     "year": "1949"
   },
+  "southern comfort|1981": {
+    "imdbID": "tt0083111",
+    "source": "exact_year",
+    "title": "Southern Comfort",
+    "year": "1981"
+  },
   "southland tales|2006": {
     "imdbID": "tt0405336",
     "source": "exact",
@@ -8699,6 +8783,12 @@
     "title": "Stir of Echoes",
     "year": "1999"
   },
+  "stolen desire|1958": {
+    "imdbID": "tt0052016",
+    "source": "exact",
+    "title": "Stolen Desire",
+    "year": "1958"
+  },
   "stolen kingdom|2026": {
     "imdbID": "tt22245582",
     "source": "exact_year",
@@ -8764,6 +8854,12 @@
     "source": "exact_year",
     "title": "Street Fighter",
     "year": "2026"
+  },
+  "streets of fire|1984": {
+    "imdbID": "tt0088194",
+    "source": "exact_year",
+    "title": "Streets of Fire",
+    "year": "1984"
   },
   "stress is three|1968": {
     "imdbID": "tt0063651",
@@ -9161,6 +9257,12 @@
     "title": "The Ballad of Little Jo",
     "year": "1993"
   },
+  "the ballad of narayama|1983": {
+    "imdbID": "tt0084390",
+    "source": "exact",
+    "title": "The Ballad of Narayama",
+    "year": "1983"
+  },
   "the beach|2000": {
     "imdbID": "tt0163978",
     "source": "exact",
@@ -9541,7 +9643,7 @@
   },
   "the debut|2000": {
     "imdbID": "tt0163745",
-    "source": "exact",
+    "source": "search",
     "title": "The Debut",
     "year": "2000"
   },
@@ -9653,11 +9755,23 @@
     "title": "The Drift",
     "year": "2014"
   },
+  "the driver|1978": {
+    "imdbID": "tt0077474",
+    "source": "exact_year",
+    "title": "The Driver",
+    "year": "1978"
+  },
   "the dumpling queen|2025": {
     "imdbID": "tt29429728",
     "source": "exact_year",
     "title": "The Dumpling Queen",
     "year": "2025"
+  },
+  "the eel|1997": {
+    "imdbID": "tt0120408",
+    "source": "exact",
+    "title": "The Eel",
+    "year": "1997"
   },
   "the eight diagram pole fighter|1984": {
     "imdbID": "tt0086606",
@@ -10133,6 +10247,12 @@
     "title": "The Innkeepers",
     "year": "2011"
   },
+  "the insect woman|1963": {
+    "imdbID": "tt0057363",
+    "source": "exact",
+    "title": "The Insect Woman",
+    "year": "1963"
+  },
   "the insider|1999": {
     "imdbID": "tt0140352",
     "source": "exact",
@@ -10312,6 +10432,12 @@
     "source": "exact_year",
     "title": "The Long Goodbye",
     "year": "1973"
+  },
+  "the long riders|1980": {
+    "imdbID": "tt0081071",
+    "source": "exact_year",
+    "title": "The Long Riders",
+    "year": "1980"
   },
   "the lord of the rings: the fellowship of the ring|2001": {
     "imdbID": "tt0120737",
@@ -10696,6 +10822,12 @@
     "source": "exact",
     "title": "The Pollen of Flowers",
     "year": "1972"
+  },
+  "the pornographers|1966": {
+    "imdbID": "tt0060560",
+    "source": "exact",
+    "title": "The Pornographers",
+    "year": "1966"
   },
   "the power of kangwon province|1998": {
     "imdbID": "tt0156906",
@@ -11795,6 +11927,12 @@
     "title": "Tremors",
     "year": "1990"
   },
+  "trespass|1992": {
+    "imdbID": "tt0105636",
+    "source": "exact_year",
+    "title": "Trespass",
+    "year": "1992"
+  },
   "trial of hein|2026": {
     "imdbID": "tt33522697",
     "source": "exact",
@@ -12125,6 +12263,12 @@
     "title": "Vengeance Is Mine",
     "year": "1984"
   },
+  "vengeance is mine|2021": {
+    "imdbID": "tt11650226",
+    "source": "exact",
+    "title": "Vengeance Is Mine",
+    "year": "2021"
+  },
   "vera|2022": {
     "imdbID": "tt12802546",
     "source": "search",
@@ -12208,6 +12352,12 @@
     "source": "exact_year",
     "title": "Volver",
     "year": "2006"
+  },
+  "voyage to italy|1999": {
+    "imdbID": "tt0173772",
+    "source": "search",
+    "title": "My Voyage to Italy",
+    "year": "1999"
   },
   "vrushakarma|2026": {
     "imdbID": "tt28666886",
@@ -12676,6 +12826,12 @@
     "source": "exact",
     "title": "Zachariah",
     "year": "1971"
+  },
+  "zegen|1987": {
+    "imdbID": "tt0094370",
+    "source": "exact",
+    "title": "Zegen",
+    "year": "1987"
   },
   "zidane: a 21st century portrait|2006": {
     "imdbID": "tt0478337",
