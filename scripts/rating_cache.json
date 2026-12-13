@@ -767,6 +767,12 @@
     "title": "Animal Farm",
     "year": "2026"
   },
+  "animal kingdom|2010": {
+    "imdbID": "tt1313092",
+    "source": "exact",
+    "title": "Animal Kingdom",
+    "year": "2010"
+  },
   "another world|2026": {
     "imdbID": "tt36639436",
     "source": "exact_year",
@@ -2661,6 +2667,12 @@
     "imdbID": "tt10954718",
     "source": "exact_year",
     "title": "Dog Man",
+    "year": "2025"
+  },
+  "dog of god|2025": {
+    "imdbID": "tt33738802",
+    "source": "exact_year",
+    "title": "Dog of God / Dieva suns",
     "year": "2025"
   },
   "dog star man|1964": {
@@ -5375,6 +5387,12 @@
     "title": "Landscape in the Mist",
     "year": "1988"
   },
+  "last action hero|1993": {
+    "imdbID": "tt0107362",
+    "source": "exact",
+    "title": "Last Action Hero",
+    "year": "1993"
+  },
   "last night in taipei|2025": {
     "imdbID": "tt38162481",
     "source": "exact_year",
@@ -5410,6 +5428,12 @@
     "source": "exact_year",
     "title": "Late Fame",
     "year": "2025"
+  },
+  "late fame|2026": {
+    "imdbID": "tt32298494",
+    "source": "exact",
+    "title": "Late Fame",
+    "year": "2026"
   },
   "late spring|1949": {
     "imdbID": "tt0041154",
@@ -5902,6 +5926,12 @@
     "source": "exact",
     "title": "Marie and Bruce",
     "year": "2004"
+  },
+  "marie antoinette|2006": {
+    "imdbID": "tt0422720",
+    "source": "exact",
+    "title": "Marie Antoinette",
+    "year": "2006"
   },
   "marnie|1964": {
     "imdbID": "tt0058329",
@@ -7529,6 +7559,12 @@
     "title": "Practical Magic",
     "year": "1998"
   },
+  "predator|1987": {
+    "imdbID": "tt0093773",
+    "source": "exact",
+    "title": "Predator",
+    "year": "1987"
+  },
   "premarital|2016": {
     "imdbID": "tt6918652",
     "source": "exact",
@@ -8008,6 +8044,12 @@
     "source": "exact",
     "title": "Rose",
     "year": "2011"
+  },
+  "route one/usa|1989": {
+    "imdbID": "tt0098227",
+    "source": "exact",
+    "title": "Route One USA",
+    "year": "1989"
   },
   "roy cohn/jack smith|1994": {
     "imdbID": "tt0111025",
@@ -8506,6 +8548,12 @@
     "source": "exact",
     "title": "SLC Punk!",
     "year": "1998"
+  },
+  "sleeping beauty|1959": {
+    "imdbID": "tt0053285",
+    "source": "exact",
+    "title": "Sleeping Beauty",
+    "year": "1959"
   },
   "slither|2006": {
     "imdbID": "tt0439815",
@@ -9577,7 +9625,7 @@
   },
   "the conformist|1970": {
     "imdbID": "tt0065571",
-    "source": "exact_year",
+    "source": "exact",
     "title": "The Conformist",
     "year": "1970"
   },
@@ -10165,7 +10213,7 @@
   },
   "the hole|2001": {
     "imdbID": "tt0242527",
-    "source": "exact_year",
+    "source": "exact",
     "title": "The Hole",
     "year": "2001"
   },
@@ -10270,6 +10318,12 @@
     "source": "exact_year",
     "title": "The Hunger",
     "year": "2025"
+  },
+  "the hunt for red october|1990": {
+    "imdbID": "tt0099810",
+    "source": "exact",
+    "title": "The Hunt for Red October",
+    "year": "1990"
   },
   "the illiac passion|1967": {
     "imdbID": "tt0136261",
@@ -10549,7 +10603,7 @@
   },
   "the magnificent ambersons|1942": {
     "imdbID": "tt0035015",
-    "source": "exact_year",
+    "source": "exact",
     "title": "The Magnificent Ambersons",
     "year": "1942"
   },
@@ -10913,6 +10967,12 @@
     "title": "The Practice of Love",
     "year": "1985"
   },
+  "the preacher’s wife|1996": {
+    "imdbID": "tt0117372",
+    "source": "exact",
+    "title": "The Preacher's Wife",
+    "year": "1996"
+  },
   "the princess bride|1987": {
     "imdbID": "tt0093779",
     "source": "exact_year",
@@ -10997,6 +11057,12 @@
     "title": "The Rescuers",
     "year": "1977"
   },
+  "the return|2003": {
+    "imdbID": "tt0376968",
+    "source": "exact",
+    "title": "The Return",
+    "year": "2003"
+  },
   "the rider|2017": {
     "imdbID": "tt6217608",
     "source": "exact_year",
@@ -11008,6 +11074,12 @@
     "source": "exact_year",
     "title": "The Rivals of Amziah King",
     "year": "2025"
+  },
+  "the river|1984": {
+    "imdbID": "tt0088007",
+    "source": "search",
+    "title": "The River",
+    "year": "1984"
   },
   "the rocky horror picture show|1975": {
     "imdbID": "tt0073629",
@@ -11206,6 +11278,12 @@
     "source": "exact",
     "title": "The Souvenir",
     "year": "2019"
+  },
+  "the spider's stratagem|1970": {
+    "imdbID": "tt0066413",
+    "source": "exact",
+    "title": "The Spider's Stratagem",
+    "year": "1970"
   },
   "the spiral|1978": {
     "imdbID": "tt0078310",
