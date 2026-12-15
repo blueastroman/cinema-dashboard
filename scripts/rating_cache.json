@@ -1181,6 +1181,12 @@
     "title": "Best in Show",
     "year": "2025–"
   },
+  "best in show|2000": {
+    "imdbID": "tt0218839",
+    "source": "exact_year",
+    "title": "Best in Show",
+    "year": "2000"
+  },
   "best pancakes in the county|2027": {
     "imdbID": "tt38258118",
     "source": "exact",
@@ -2056,6 +2062,12 @@
     "source": "exact",
     "title": "Clueless",
     "year": "1995"
+  },
+  "clue|1985": {
+    "imdbID": "tt0088930",
+    "source": "exact_year",
+    "title": "Clue",
+    "year": "1985"
   },
   "cluny brown|1946": {
     "imdbID": "tt0038419",
@@ -3233,6 +3245,12 @@
     "title": "Eyes Wide Shut",
     "year": "1999"
   },
+  "face/off|1997": {
+    "imdbID": "tt0119094",
+    "source": "exact_year",
+    "title": "Face/Off",
+    "year": "1997"
+  },
   "fall 2: deadpoint|2026": {
     "imdbID": "tt31192372",
     "source": "exact_year",
@@ -3718,6 +3736,12 @@
     "source": "exact_year",
     "title": "Gaslight",
     "year": "1944"
+  },
+  "gattaca|1997": {
+    "imdbID": "tt0119177",
+    "source": "exact_year",
+    "title": "Gattaca",
+    "year": "1997"
   },
   "genealogy|1979": {
     "imdbID": "tt0077330",
@@ -4384,6 +4408,12 @@
     "source": "exact",
     "title": "Hellraiser",
     "year": "1987"
+  },
+  "henry fool|1997": {
+    "imdbID": "tt0122529",
+    "source": "exact_year",
+    "title": "Henry Fool",
+    "year": "1997"
   },
   "henry: portrait of a serial killer|1986": {
     "imdbID": "tt0099763",
@@ -6388,6 +6418,12 @@
     "source": "exact",
     "title": "My Architect",
     "year": "2003"
+  },
+  "my best friend's wedding|1997": {
+    "imdbID": "tt0119738",
+    "source": "exact_year",
+    "title": "My Best Friend's Wedding",
+    "year": "1997"
   },
   "my brother's wedding|1983": {
     "imdbID": "tt0087763",
@@ -8608,6 +8644,12 @@
     "source": "exact_year",
     "title": "So This Is Paris",
     "year": "1926"
+  },
+  "society|1992": {
+    "imdbID": "tt0098354",
+    "source": "exact",
+    "title": "Society",
+    "year": "1992"
   },
   "socrates|2018": {
     "imdbID": "tt8026554",
@@ -10972,6 +11014,12 @@
     "source": "exact",
     "title": "The Preacher's Wife",
     "year": "1996"
+  },
+  "the prestige|2006": {
+    "imdbID": "tt0482571",
+    "source": "search",
+    "title": "The Prestige",
+    "year": "2006"
   },
   "the princess bride|1987": {
     "imdbID": "tt0093779",
