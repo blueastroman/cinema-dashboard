@@ -95,6 +95,12 @@
     "title": "42",
     "year": "2013"
   },
+  "48 hrs.|1982": {
+    "imdbID": "tt0083511",
+    "source": "exact_year",
+    "title": "48 Hrs.",
+    "year": "1982"
+  },
   "5 centimeters per second|2007": {
     "imdbID": "tt0983213",
     "source": "exact",
@@ -220,6 +226,12 @@
     "source": "exact",
     "title": "A Man of His Time",
     "year": "2026"
+  },
+  "a man vanishes|1967": {
+    "imdbID": "tt0062043",
+    "source": "exact_year",
+    "title": "A Man Vanishes",
+    "year": "1967"
   },
   "a man walks down the street|2025": {
     "imdbID": "tt33502346",
@@ -358,6 +370,12 @@
     "source": "exact",
     "title": "Above the Rim",
     "year": "1994"
+  },
+  "accident|1967": {
+    "imdbID": "tt0061328",
+    "source": "exact_year",
+    "title": "Accident",
+    "year": "1967"
   },
   "adaptation.|2002": {
     "imdbID": "tt0268126",
@@ -515,6 +533,12 @@
     "title": "Aliens",
     "year": "1986"
   },
+  "alien|1979": {
+    "imdbID": "tt0078748",
+    "source": "exact_year",
+    "title": "Alien",
+    "year": "1979"
+  },
   "alien³|1992": {
     "imdbID": "tt0103644",
     "source": "exact",
@@ -538,6 +562,12 @@
     "source": "exact",
     "title": "All About My Mother",
     "year": "1999"
+  },
+  "all dirt roads taste of salt|2023": {
+    "imdbID": "tt11534720",
+    "source": "exact",
+    "title": "All Dirt Roads Taste of Salt",
+    "year": "2023"
   },
   "all dogs go to heaven|1989": {
     "imdbID": "tt0096787",
@@ -833,6 +863,12 @@
     "title": "Artificial",
     "year": "2020"
   },
+  "artificial|2026": {
+    "imdbID": "tt37171180",
+    "source": "exact_year",
+    "title": "Artificial",
+    "year": "2026"
+  },
   "asako i & ii|2018": {
     "imdbID": "tt7112154",
     "source": "exact",
@@ -899,6 +935,12 @@
     "title": "Avedon",
     "year": "2026"
   },
+  "avengers: doomsday|2026": {
+    "imdbID": "tt21357150",
+    "source": "exact_year",
+    "title": "Avengers: Doomsday",
+    "year": "2026"
+  },
   "avengers: endgame|2019": {
     "imdbID": "tt4154796",
     "source": "exact",
@@ -916,6 +958,12 @@
     "source": "exact",
     "title": "Babe",
     "year": "1995"
+  },
+  "back to the beach|1987": {
+    "imdbID": "tt0092608",
+    "source": "exact_year",
+    "title": "Back to the Beach",
+    "year": "1987"
   },
   "back to the future|1985": {
     "imdbID": "tt0088763",
@@ -940,6 +988,12 @@
     "source": "exact_year",
     "title": "Bad Counselors",
     "year": "2026"
+  },
+  "bad santa|2003": {
+    "imdbID": "tt0307987",
+    "source": "exact_year",
+    "title": "Bad Santa",
+    "year": "2003"
   },
   "bait|2025": {
     "imdbID": "tt33365145",
@@ -1049,6 +1103,12 @@
     "title": "Beavis and Butt-Head Do America",
     "year": "1996"
   },
+  "bedford park|2026": {
+    "imdbID": "tt35504660",
+    "source": "exact_year",
+    "title": "Bedford Park",
+    "year": "2026"
+  },
   "beetlejuice": {
     "imdbID": "tt0094721",
     "source": "exact",
@@ -1078,6 +1138,12 @@
     "source": "search",
     "title": "Behemoth",
     "year": "2011"
+  },
+  "behemoth!|2026": {
+    "imdbID": "tt36415529",
+    "source": "exact_year",
+    "title": "Behemoth!",
+    "year": "2026"
   },
   "being heumann|2026": {
     "imdbID": "tt15095848",
@@ -1114,6 +1180,12 @@
     "source": "exact",
     "title": "Bernstein's Wall",
     "year": "2021"
+  },
+  "best in show|2000": {
+    "imdbID": "tt0218839",
+    "source": "exact_year",
+    "title": "Best in Show",
+    "year": "2000"
   },
   "best pancakes in the county|2027": {
     "imdbID": "tt38258118",
@@ -1217,6 +1289,18 @@
     "title": "Birds of War",
     "year": "2026"
   },
+  "birth|2004": {
+    "imdbID": "tt0337876",
+    "source": "exact_year",
+    "title": "Birth",
+    "year": "2004"
+  },
+  "bitter christmas|2026": {
+    "imdbID": "tt28088049",
+    "source": "exact_year",
+    "title": "Bitter Christmas",
+    "year": "2026"
+  },
   "black angel|1946": {
     "imdbID": "tt0038360",
     "source": "exact_year",
@@ -1301,6 +1385,12 @@
     "title": "Blow Out",
     "year": "1981"
   },
+  "blue black permanent|1992": {
+    "imdbID": "tt0103845",
+    "source": "exact",
+    "title": "Blue Black Permanent",
+    "year": "1992"
+  },
   "blue heron|2025": {
     "imdbID": "tt32252801",
     "source": "exact_year",
@@ -1318,6 +1408,12 @@
     "source": "exact",
     "title": "Blue Is the Warmest Colour",
     "year": "2013"
+  },
+  "blue ruin|2014": {
+    "imdbID": "tt2359024",
+    "source": "exact_year",
+    "title": "Blue Ruin",
+    "year": "2014"
   },
   "blue velvet": {
     "imdbID": "tt0090756",
@@ -1360,6 +1456,12 @@
     "source": "exact_year",
     "title": "Bodyguard",
     "year": "1948"
+  },
+  "boogie nights|1997": {
+    "imdbID": "tt0118749",
+    "source": "exact_year",
+    "title": "Boogie Nights",
+    "year": "1997"
   },
   "boorman and the devil|2025": {
     "imdbID": "tt37654454",
@@ -1589,6 +1691,12 @@
     "title": "California Schemin'",
     "year": "2026"
   },
+  "cameron winter at carnegie hall|2026": {
+    "imdbID": "tt44879019",
+    "source": "exact_year",
+    "title": "Cameron Winter at Carnegie Hall",
+    "year": "2026"
+  },
   "cam|2018": {
     "imdbID": "tt8361028",
     "source": "exact_year",
@@ -1757,6 +1865,12 @@
     "title": "Charlie the Wonderdog",
     "year": "2026"
   },
+  "charulata|1964": {
+    "imdbID": "tt0057935",
+    "source": "exact",
+    "title": "Charulata",
+    "year": "1964"
+  },
   "chasing butterflies|2009": {
     "imdbID": "tt0871857",
     "source": "exact",
@@ -1768,6 +1882,12 @@
     "source": "search",
     "title": "Cherry 2000",
     "year": "1987"
+  },
+  "chicago|2003": {
+    "imdbID": "tt0299658",
+    "source": "exact_year",
+    "title": "Chicago",
+    "year": "2003"
   },
   "child of divorce|1946": {
     "imdbID": "tt0038411",
@@ -1816,6 +1936,12 @@
     "source": "exact",
     "title": "Chronicle of the Years of Fire",
     "year": "1975"
+  },
+  "chronovisor|2026": {
+    "imdbID": "tt39196981",
+    "source": "exact_year",
+    "title": "Chronovisor",
+    "year": "2026"
   },
   "chungking express|1994": {
     "imdbID": "tt0109424",
@@ -1937,11 +2063,23 @@
     "title": "Cloverfield",
     "year": "2008"
   },
+  "club kid|2026": {
+    "imdbID": "tt38058097",
+    "source": "exact_year",
+    "title": "Club Kid",
+    "year": "2026"
+  },
   "clueless|1995": {
     "imdbID": "tt0112697",
     "source": "exact",
     "title": "Clueless",
     "year": "1995"
+  },
+  "clue|1985": {
+    "imdbID": "tt0088930",
+    "source": "exact_year",
+    "title": "Clue",
+    "year": "1985"
   },
   "cluny brown|1946": {
     "imdbID": "tt0038419",
@@ -2477,6 +2615,12 @@
     "title": "Diamonds",
     "year": "2024"
   },
+  "diary for my lovers|1987": {
+    "imdbID": "tt0093599",
+    "source": "exact",
+    "title": "Diary for My Lovers",
+    "year": "1987"
+  },
   "diary of a chambermaid|1964": {
     "imdbID": "tt0058249",
     "source": "exact_year",
@@ -2499,6 +2643,12 @@
     "imdbID": "tt31450459",
     "source": "exact_year",
     "title": "Digger",
+    "year": "2026"
+  },
+  "dire duplicity|2026": {
+    "imdbID": "tt39029658",
+    "source": "exact_year",
+    "title": "Dire Duplicity",
     "year": "2026"
   },
   "dirty ho|1979": {
@@ -2547,6 +2697,12 @@
     "imdbID": "tt10954718",
     "source": "exact_year",
     "title": "Dog Man",
+    "year": "2025"
+  },
+  "dog of god|2025": {
+    "imdbID": "tt33738802",
+    "source": "exact_year",
+    "title": "Dog of God / Dieva suns",
     "year": "2025"
   },
   "dog star man|1964": {
@@ -2639,6 +2795,12 @@
     "title": "Dr. Jack",
     "year": "1922"
   },
+  "dr. akagi|1998": {
+    "imdbID": "tt0155796",
+    "source": "exact_year",
+    "title": "Dr. Akagi",
+    "year": "1998"
+  },
   "dr. strangelove|2012": {
     "imdbID": "tt8207486",
     "source": "exact",
@@ -2711,6 +2873,12 @@
     "title": "Drunken Noodles",
     "year": "2025"
   },
+  "dry season|2006": {
+    "imdbID": "tt0825241",
+    "source": "exact",
+    "title": "Dry Season",
+    "year": "2006"
+  },
   "duck soup|1933": {
     "imdbID": "tt0023969",
     "source": "exact",
@@ -2722,6 +2890,12 @@
     "source": "exact_year",
     "title": "Dumplings",
     "year": "2004"
+  },
+  "dune: part three|2026": {
+    "imdbID": "tt31378509",
+    "source": "exact_year",
+    "title": "Dune: Part Three",
+    "year": "2026"
   },
   "dune: part two|2024": {
     "imdbID": "tt15239678",
@@ -2800,6 +2974,12 @@
     "source": "exact_year",
     "title": "Eat Drink Man Woman",
     "year": "1994"
+  },
+  "ebenezer|2025": {
+    "imdbID": "tt36667189",
+    "source": "exact_year",
+    "title": "Ebenezer",
+    "year": "2025"
   },
   "eddington|2025": {
     "imdbID": "tt31176520",
@@ -2885,6 +3065,12 @@
     "title": "Elephant",
     "year": "2003"
   },
+  "elf|2003": {
+    "imdbID": "tt0319343",
+    "source": "exact_year",
+    "title": "Elf",
+    "year": "2003"
+  },
   "elijah peel|2026": {
     "imdbID": "tt37442781",
     "source": "exact_year",
@@ -2903,6 +3089,12 @@
     "title": "Elisa",
     "year": "2025"
   },
+  "elsinore|2026": {
+    "imdbID": "tt37363222",
+    "source": "exact_year",
+    "title": "Elsinore",
+    "year": "2026"
+  },
   "emperor of the north|1973": {
     "imdbID": "tt0070030",
     "source": "exact",
@@ -2914,6 +3106,18 @@
     "source": "exact_year",
     "title": "Empire of the Sun",
     "year": "1987"
+  },
+  "end of the century: the story of the ramones|2003": {
+    "imdbID": "tt0368711",
+    "source": "exact_year",
+    "title": "End of the Century: The Story of the Ramones",
+    "year": "2003"
+  },
+  "endless desire|1958": {
+    "imdbID": "tt0051704",
+    "source": "exact_year",
+    "title": "Endless Desire",
+    "year": "1958"
   },
   "ene repeat|2026": {
     "imdbID": "tt37501891",
@@ -2962,6 +3166,12 @@
     "source": "exact",
     "title": "Europa",
     "year": "1991"
+  },
+  "eve's bayou|1997": {
+    "imdbID": "tt0119080",
+    "source": "exact_year",
+    "title": "Eve's Bayou",
+    "year": "1997"
   },
   "everest: the other side|2026": {
     "imdbID": "tt38691481",
@@ -3046,6 +3256,24 @@
     "source": "exact_year",
     "title": "The Exorcist III",
     "year": "1990"
+  },
+  "extreme prejudice|1987": {
+    "imdbID": "tt0092997",
+    "source": "exact_year",
+    "title": "Extreme Prejudice",
+    "year": "1987"
+  },
+  "eyes wide shut|1999": {
+    "imdbID": "tt0120663",
+    "source": "exact_year",
+    "title": "Eyes Wide Shut",
+    "year": "1999"
+  },
+  "face/off|1997": {
+    "imdbID": "tt0119094",
+    "source": "exact_year",
+    "title": "Face/Off",
+    "year": "1997"
   },
   "fall 2: deadpoint|2026": {
     "imdbID": "tt31192372",
@@ -3275,6 +3503,12 @@
     "title": "Flywheel: Ignition of the Soul",
     "year": "2026"
   },
+  "focker in-law|2026": {
+    "imdbID": "tt34966140",
+    "source": "exact_year",
+    "title": "Focker-In-Law",
+    "year": "2026"
+  },
   "focker-in-law|2026": {
     "imdbID": "tt34966140",
     "source": "exact_year",
@@ -3437,6 +3671,12 @@
     "title": "Full Contact",
     "year": "1992"
   },
+  "full moon rising: the charles band story|2025": {
+    "imdbID": "tt38266402",
+    "source": "exact",
+    "title": "Full Moon Rising: The Charles Band Story",
+    "year": "2025"
+  },
   "funeral parade of roses|1969": {
     "imdbID": "tt0064068",
     "source": "exact_year",
@@ -3527,6 +3767,12 @@
     "title": "Gaslight",
     "year": "1944"
   },
+  "gattaca|1997": {
+    "imdbID": "tt0119177",
+    "source": "exact_year",
+    "title": "Gattaca",
+    "year": "1997"
+  },
   "genealogy|1979": {
     "imdbID": "tt0077330",
     "source": "exact",
@@ -3550,6 +3796,12 @@
     "source": "exact",
     "title": "Gentlemen Prefer Blondes",
     "year": "1953"
+  },
+  "george michael: the faith tour|2026": {
+    "imdbID": "tt40564737",
+    "source": "exact_year",
+    "title": "George Michael: The Faith Tour",
+    "year": "2026"
   },
   "germany, year zero|1949": {
     "imdbID": "tt0039417",
@@ -3677,6 +3929,12 @@
     "title": "Godzilla Minus One",
     "year": "2023"
   },
+  "godzilla minus zero|2026": {
+    "imdbID": "tt34384661",
+    "source": "exact_year",
+    "title": "Godzilla Minus Zero",
+    "year": "2026"
+  },
   "godzilla vs. biollante|1989": {
     "imdbID": "tt0097444",
     "source": "exact_year",
@@ -3761,6 +4019,12 @@
     "title": "Goodbye, Dragon Inn",
     "year": "2003"
   },
+  "goodbye south, goodbye|1996": {
+    "imdbID": "tt0117151",
+    "source": "exact_year",
+    "title": "Goodbye South, Goodbye",
+    "year": "1996"
+  },
   "goodfellas": {
     "imdbID": "tt0099685",
     "source": "exact",
@@ -3814,6 +4078,12 @@
     "source": "exact",
     "title": "Grave of the Fireflies",
     "year": "1989"
+  },
+  "green room|2016": {
+    "imdbID": "tt4062536",
+    "source": "exact_year",
+    "title": "Green Room",
+    "year": "2016"
   },
   "gregg allman: the music of my soul|2026": {
     "imdbID": "tt40210973",
@@ -3899,6 +4169,12 @@
     "title": "Hadestown: The Musical",
     "year": "2026"
   },
+  "hadoota|2026": {
+    "imdbID": "tt43638234",
+    "source": "exact_year",
+    "title": "Hadoota",
+    "year": "2026"
+  },
   "hairspray|2007": {
     "imdbID": "tt0427327",
     "source": "exact_year",
@@ -3970,6 +4246,18 @@
     "source": "search",
     "title": "Happy Hour",
     "year": "2015"
+  },
+  "happy together|1997": {
+    "imdbID": "tt0118845",
+    "source": "exact_year",
+    "title": "Happy Together",
+    "year": "1997"
+  },
+  "hard times|1975": {
+    "imdbID": "tt0073092",
+    "source": "exact_year",
+    "title": "Hard Times",
+    "year": "1975"
   },
   "harold and maude|1971": {
     "imdbID": "tt0067185",
@@ -4151,6 +4439,12 @@
     "title": "Hellraiser",
     "year": "1987"
   },
+  "henry fool|1997": {
+    "imdbID": "tt0122529",
+    "source": "exact_year",
+    "title": "Henry Fool",
+    "year": "1997"
+  },
   "henry: portrait of a serial killer|1986": {
     "imdbID": "tt0099763",
     "source": "exact",
@@ -4179,6 +4473,12 @@
     "imdbID": "tt17055444",
     "source": "exact_year",
     "title": "Hershey",
+    "year": "2026"
+  },
+  "hexed|2026": {
+    "imdbID": "tt38077943",
+    "source": "exact_year",
+    "title": "Hexed",
     "year": "2026"
   },
   "high and low|1963": {
@@ -4307,6 +4607,12 @@
     "title": "House of 1000 Corpses",
     "year": "2003"
   },
+  "how the grinch stole christmas|2000": {
+    "imdbID": "tt0170016",
+    "source": "exact_year",
+    "title": "How the Grinch Stole Christmas",
+    "year": "2000"
+  },
   "how to divorce during the war|2026": {
     "imdbID": "tt29009930",
     "source": "exact",
@@ -4403,6 +4709,12 @@
     "title": "I Love Boosters",
     "year": "2026"
   },
+  "i play rocky|2026": {
+    "imdbID": "tt11995650",
+    "source": "exact_year",
+    "title": "I Play Rocky",
+    "year": "2026"
+  },
   "i saw the tv glow|2024": {
     "imdbID": "tt15574270",
     "source": "exact_year",
@@ -4443,6 +4755,12 @@
     "imdbID": "tt6628920",
     "source": "exact_year",
     "title": "Idiots",
+    "year": "2026"
+  },
+  "idupu kayitham|2026": {
+    "imdbID": "tt33059523",
+    "source": "exact_year",
+    "title": "Idupu Kayitham",
     "year": "2026"
   },
   "if i go will they miss me|2026": {
@@ -4583,6 +4901,12 @@
     "title": "Instructions Not Included",
     "year": "2013"
   },
+  "intentions of murder|1964": {
+    "imdbID": "tt0057829",
+    "source": "exact_year",
+    "title": "Intentions of Murder",
+    "year": "1964"
+  },
   "interstellar|2014": {
     "imdbID": "tt0816692",
     "source": "exact",
@@ -4594,6 +4918,12 @@
     "source": "exact",
     "title": "Introduction",
     "year": "2021"
+  },
+  "invasion of the body snatchers|1978": {
+    "imdbID": "tt0077745",
+    "source": "exact_year",
+    "title": "Invasion of the Body Snatchers",
+    "year": "1978"
   },
   "invisible adversaries|1977": {
     "imdbID": "tt0076204",
@@ -4672,6 +5002,12 @@
     "source": "exact_year",
     "title": "It's a Mad Mad Mad Mad World",
     "year": "1963"
+  },
+  "it's a wonderful life|2025": {
+    "imdbID": "tt39197235",
+    "source": "exact_year",
+    "title": "It's a Wonderful Life",
+    "year": "2025"
   },
   "itllu arjuna|2026": {
     "imdbID": "tt39131708",
@@ -4811,6 +5147,12 @@
     "title": "Johnny Guitar",
     "year": "1954"
   },
+  "johnny handsome|1989": {
+    "imdbID": "tt0097626",
+    "source": "exact_year",
+    "title": "Johnny Handsome",
+    "year": "1989"
+  },
   "jonah who will be 25 in the year 2000|1976": {
     "imdbID": "tt0074718",
     "source": "exact",
@@ -4847,6 +5189,12 @@
     "title": "Juice",
     "year": "1992"
   },
+  "jumanji: open world|2026": {
+    "imdbID": "tt26735127",
+    "source": "exact_year",
+    "title": "Jumanji: Open World",
+    "year": "2026"
+  },
   "jurassic park|1993": {
     "imdbID": "tt0107290",
     "source": "exact",
@@ -4876,6 +5224,12 @@
     "source": "exact",
     "title": "Kangaroo Island",
     "year": "2024"
+  },
+  "karayuki-san|1975": {
+    "imdbID": "tt0073226",
+    "source": "exact_year",
+    "title": "Karayuki-san",
+    "year": "1975"
   },
   "keane|2004": {
     "imdbID": "tt0420291",
@@ -5021,6 +5375,12 @@
     "title": "La bola negra",
     "year": "2026"
   },
+  "la fanciulla del west|1991": {
+    "imdbID": "tt0255160",
+    "source": "exact_year",
+    "title": "La fanciulla del West",
+    "year": "1991"
+  },
   "la gioia|2025": {
     "imdbID": "tt35093403",
     "source": "exact",
@@ -5050,6 +5410,12 @@
     "source": "exact",
     "title": "La Notte",
     "year": "1961"
+  },
+  "la notte|1962": {
+    "imdbID": "tt0054130",
+    "source": "exact",
+    "title": "La Notte",
+    "year": "1962"
   },
   "la raulito|1975": {
     "imdbID": "tt0072068",
@@ -5255,6 +5621,12 @@
     "title": "Lightning Bug",
     "year": "2004"
   },
+  "lights of night|2017": {
+    "imdbID": "tt32394716",
+    "source": "search",
+    "title": "Lights of Last Night",
+    "year": "2017"
+  },
   "linda linda linda|2005": {
     "imdbID": "tt0468795",
     "source": "exact_year",
@@ -5272,6 +5644,12 @@
     "source": "exact_year",
     "title": "Littermates",
     "year": "2026"
+  },
+  "little by little|1970": {
+    "imdbID": "tt0129303",
+    "source": "exact",
+    "title": "Little by Little",
+    "year": "1970"
   },
   "little fugitive|1953": {
     "imdbID": "tt0046004",
@@ -5465,6 +5843,12 @@
     "title": "Mad Max: Fury Road",
     "year": "2015"
   },
+  "madame dubarry|1914": {
+    "imdbID": "tt13907642",
+    "source": "exact",
+    "title": "Madame Dubarry",
+    "year": "1914"
+  },
   "madden|2026": {
     "imdbID": "tt24818230",
     "source": "exact_year",
@@ -5531,6 +5915,12 @@
     "title": "Making Marie Antoinette",
     "year": "2026"
   },
+  "makkal kaavalan|2026": {
+    "imdbID": "tt43748976",
+    "source": "exact_year",
+    "title": "Makkal Kaavalan",
+    "year": "2026"
+  },
   "mala noche|1986": {
     "imdbID": "tt0089537",
     "source": "exact",
@@ -5554,6 +5944,12 @@
     "source": "exact",
     "title": "Man of Marble",
     "year": "1977"
+  },
+  "mandabi|1968": {
+    "imdbID": "tt0063268",
+    "source": "exact",
+    "title": "Mandabi",
+    "year": "1968"
   },
   "mandy|2018": {
     "imdbID": "tt6998518",
@@ -5584,6 +5980,12 @@
     "source": "exact_year",
     "title": "Manila's Finest",
     "year": "2025"
+  },
+  "manon|1949": {
+    "imdbID": "tt0041634",
+    "source": "exact_year",
+    "title": "Manon",
+    "year": "1949"
   },
   "manos: the hands of fate|1966": {
     "imdbID": "tt0060666",
@@ -5645,6 +6047,12 @@
     "title": "Married to the Mob",
     "year": "1988"
   },
+  "mars attacks!|1996": {
+    "imdbID": "tt0116996",
+    "source": "exact_year",
+    "title": "Mars Attacks!",
+    "year": "1996"
+  },
   "martin eden|2019": {
     "imdbID": "tt4516162",
     "source": "exact_year",
@@ -5674,6 +6082,12 @@
     "source": "exact_year",
     "title": "Medea",
     "year": "1988"
+  },
+  "meet me in st. louis|1944": {
+    "imdbID": "tt0037059",
+    "source": "exact_year",
+    "title": "Meet Me in St. Louis",
+    "year": "1944"
   },
   "megalopolis|2024": {
     "imdbID": "tt10128846",
@@ -5800,6 +6214,12 @@
     "source": "exact",
     "title": "Minotaur",
     "year": "2006"
+  },
+  "minotaur|2026": {
+    "imdbID": "tt37118301",
+    "source": "exact_year",
+    "title": "Minotaur",
+    "year": "2026"
   },
   "miracle in harlem|1948": {
     "imdbID": "tt0040593",
@@ -6041,6 +6461,12 @@
     "title": "Muppet Treasure Island",
     "year": "1996"
   },
+  "murder party|2007": {
+    "imdbID": "tt0878695",
+    "source": "exact_year",
+    "title": "Murder Party",
+    "year": "2007"
+  },
   "museum hours|2012": {
     "imdbID": "tt2268732",
     "source": "exact",
@@ -6058,6 +6484,12 @@
     "source": "exact",
     "title": "My Architect",
     "year": "2003"
+  },
+  "my best friend's wedding|1997": {
+    "imdbID": "tt0119738",
+    "source": "exact_year",
+    "title": "My Best Friend's Wedding",
+    "year": "1997"
   },
   "my brother's wedding|1983": {
     "imdbID": "tt0087763",
@@ -6148,6 +6580,12 @@
     "source": "exact_year",
     "title": "Namaslay",
     "year": "2026"
+  },
+  "national lampoon's christmas vacation|1989": {
+    "imdbID": "tt0097958",
+    "source": "exact_year",
+    "title": "National Lampoon's Christmas Vacation",
+    "year": "1989"
   },
   "national theatre live: all my sons|2019": {
     "imdbID": "tt9382224",
@@ -6575,6 +7013,12 @@
     "title": "Once Upon a Time in China",
     "year": "1991"
   },
+  "once upon a time in harlem|2026": {
+    "imdbID": "tt39163347",
+    "source": "exact_year",
+    "title": "Once Upon a Time in Harlem",
+    "year": "2026"
+  },
   "once upon a time in the middle east|2026": {
     "imdbID": "tt34386754",
     "source": "exact_year",
@@ -6629,6 +7073,12 @@
     "title": "One Spoon of Chocolate",
     "year": "2026"
   },
+  "ong-bak: the thai warrior|2005": {
+    "imdbID": "tt0368909",
+    "source": "exact",
+    "title": "Ong-Bak: The Thai Warrior",
+    "year": "2005"
+  },
   "only god forgives|2013": {
     "imdbID": "tt1602613",
     "source": "exact_year",
@@ -6665,6 +7115,12 @@
     "title": "Orpheus",
     "year": "1950"
   },
+  "otello|1986": {
+    "imdbID": "tt0091699",
+    "source": "exact_year",
+    "title": "Otello",
+    "year": "1986"
+  },
   "other mommy|2026": {
     "imdbID": "tt36586020",
     "source": "exact_year",
@@ -6676,6 +7132,12 @@
     "source": "exact",
     "title": "Other People's Children",
     "year": "2022"
+  },
+  "our hero, balthazar|2026": {
+    "imdbID": "tt36589928",
+    "source": "exact_year",
+    "title": "Our Hero, Balthazar",
+    "year": "2026"
   },
   "our land|2025": {
     "imdbID": "tt37846982",
@@ -6797,6 +7259,12 @@
     "title": "Paper Tiger",
     "year": "1975"
   },
+  "paper tiger|2026": {
+    "imdbID": "tt34385689",
+    "source": "exact_year",
+    "title": "Paper Tiger",
+    "year": "2026"
+  },
   "paprika|2007": {
     "imdbID": "tt0851578",
     "source": "exact",
@@ -6850,6 +7318,12 @@
     "source": "exact",
     "title": "Parisienne",
     "year": "2015"
+  },
+  "parsifal|1982": {
+    "imdbID": "tt0084476",
+    "source": "exact_year",
+    "title": "Parsifal",
+    "year": "1982"
   },
   "passenger|1963": {
     "imdbID": "tt0054159",
@@ -6982,6 +7456,12 @@
     "source": "exact_year",
     "title": "Pickup on South Street",
     "year": "1953"
+  },
+  "pigs and battleships|1961": {
+    "imdbID": "tt0054709",
+    "source": "exact_year",
+    "title": "Pigs and Battleships",
+    "year": "1961"
   },
   "pillion": {
     "imdbID": "tt32321317",
@@ -7247,6 +7727,18 @@
     "title": "Prison on Fire",
     "year": "1987"
   },
+  "profound desires of the gods|1968": {
+    "imdbID": "tt0063173",
+    "source": "exact_year",
+    "title": "Profound Desires of the Gods",
+    "year": "1968"
+  },
+  "project hail mary|2026": {
+    "imdbID": "tt12042730",
+    "source": "override",
+    "title": "Project Hail Mary",
+    "year": "2026"
+  },
   "psycho ii|1983": {
     "imdbID": "tt0086154",
     "source": "exact",
@@ -7403,6 +7895,18 @@
     "title": "Raw",
     "year": "2016"
   },
+  "ray gunn|2026": {
+    "imdbID": "tt18270542",
+    "source": "exact_year",
+    "title": "Ray Gunn",
+    "year": "2026"
+  },
+  "rayavalasa|2026": {
+    "imdbID": "tt45152661",
+    "source": "exact_year",
+    "title": "Rayavalasa",
+    "year": "2026"
+  },
   "razor|2026": {
     "imdbID": "tt39286108",
     "source": "exact_year",
@@ -7444,6 +7948,12 @@
     "source": "exact",
     "title": "Red Flag",
     "year": "2012"
+  },
+  "red heat|1988": {
+    "imdbID": "tt0095963",
+    "source": "exact_year",
+    "title": "Red Heat",
+    "year": "1988"
   },
   "red snow|2021": {
     "imdbID": "tt12059016",
@@ -8063,6 +8573,12 @@
     "title": "Silent Night, Deadly Night",
     "year": "2025"
   },
+  "silent night|2023": {
+    "imdbID": "tt15799866",
+    "source": "exact_year",
+    "title": "Silent Night",
+    "year": "2023"
+  },
   "simply johanne|2024": {
     "imdbID": "tt28132662",
     "source": "exact",
@@ -8273,6 +8789,12 @@
     "title": "Souls of Sin",
     "year": "1949"
   },
+  "southern comfort|1981": {
+    "imdbID": "tt0083111",
+    "source": "exact_year",
+    "title": "Southern Comfort",
+    "year": "1981"
+  },
   "southland tales|2006": {
     "imdbID": "tt0405336",
     "source": "exact",
@@ -8320,6 +8842,18 @@
     "source": "exact",
     "title": "Spellbound",
     "year": "1945"
+  },
+  "spider-man \"brand new\" brand new day|2026": {
+    "imdbID": "tt22084616",
+    "source": "search",
+    "title": "Spider-Man: Brand New Day",
+    "year": "2026"
+  },
+  "spider-man: brand new day|2026": {
+    "imdbID": "tt22084616",
+    "source": "exact_year",
+    "title": "Spider-Man: Brand New Day",
+    "year": "2026"
   },
   "spider|2002": {
     "imdbID": "tt0278731",
@@ -8453,6 +8987,12 @@
     "title": "Stealing Beauty",
     "year": "1996"
   },
+  "steel magnolias|1989": {
+    "imdbID": "tt0098384",
+    "source": "exact_year",
+    "title": "Steel Magnolias",
+    "year": "1989"
+  },
   "still life / 三峡好人|2013": {
     "imdbID": "tt2395417",
     "source": "exact",
@@ -8464,6 +9004,12 @@
     "source": "exact",
     "title": "Stir of Echoes",
     "year": "1999"
+  },
+  "stolen desire|1958": {
+    "imdbID": "tt0052016",
+    "source": "exact_year",
+    "title": "Stolen Desire",
+    "year": "1958"
   },
   "stolen kingdom|2026": {
     "imdbID": "tt22245582",
@@ -8530,6 +9076,12 @@
     "source": "exact_year",
     "title": "Street Fighter",
     "year": "2026"
+  },
+  "streets of fire|1984": {
+    "imdbID": "tt0088194",
+    "source": "exact_year",
+    "title": "Streets of Fire",
+    "year": "1984"
   },
   "stress is three|1968": {
     "imdbID": "tt0063651",
@@ -8747,6 +9299,12 @@
     "title": "Tender Loving Care",
     "year": "1996"
   },
+  "tender loving care|2026": {
+    "imdbID": "tt35638092",
+    "source": "exact_year",
+    "title": "Tender Loving Care",
+    "year": "2026"
+  },
   "tenebrae|1984": {
     "imdbID": "tt0084777",
     "source": "exact",
@@ -8861,11 +9419,23 @@
     "title": "The Age of Innocence",
     "year": "1993"
   },
+  "the angry birds movie 3|2026": {
+    "imdbID": "tt32557122",
+    "source": "exact_year",
+    "title": "The Angry Birds Movie 3",
+    "year": "2026"
+  },
   "the angry birds movie|2026": {
     "imdbID": "tt32557122",
     "source": "exact_year",
     "title": "The Angry Birds Movie 3",
     "year": "2026"
+  },
+  "the apartment|1960": {
+    "imdbID": "tt0053604",
+    "source": "exact_year",
+    "title": "The Apartment",
+    "year": "1960"
   },
   "the aristocats|1970": {
     "imdbID": "tt0065421",
@@ -8908,6 +9478,12 @@
     "source": "exact",
     "title": "The Ballad of Little Jo",
     "year": "1993"
+  },
+  "the ballad of narayama|1983": {
+    "imdbID": "tt0084390",
+    "source": "exact_year",
+    "title": "The Ballad of Narayama",
+    "year": "1983"
   },
   "the beach|2000": {
     "imdbID": "tt0163978",
@@ -9107,6 +9683,12 @@
     "title": "The Cameraman",
     "year": "1928"
   },
+  "the cat in the hat|2026": {
+    "imdbID": "tt2321555",
+    "source": "exact_year",
+    "title": "The Cat in the Hat",
+    "year": "2026"
+  },
   "the celebration|1998": {
     "imdbID": "tt0154420",
     "source": "exact",
@@ -9160,6 +9742,12 @@
     "source": "exact",
     "title": "The Conformist",
     "year": "1970"
+  },
+  "the congress|2013": {
+    "imdbID": "tt1821641",
+    "source": "exact_year",
+    "title": "The Congress",
+    "year": "2013"
   },
   "the conjuring|2013": {
     "imdbID": "tt1457767",
@@ -9268,6 +9856,12 @@
     "source": "exact_year",
     "title": "The Dead Pit",
     "year": "1989"
+  },
+  "the dead|1987": {
+    "imdbID": "tt0092843",
+    "source": "exact",
+    "title": "The Dead",
+    "year": "1987"
   },
   "the death of robin hood|2026": {
     "imdbID": "tt32273171",
@@ -9389,11 +9983,23 @@
     "title": "The Drift",
     "year": "2014"
   },
+  "the driver|1978": {
+    "imdbID": "tt0077474",
+    "source": "exact_year",
+    "title": "The Driver",
+    "year": "1978"
+  },
   "the dumpling queen|2025": {
     "imdbID": "tt29429728",
     "source": "exact_year",
     "title": "The Dumpling Queen",
     "year": "2025"
+  },
+  "the eel|1997": {
+    "imdbID": "tt0120408",
+    "source": "exact_year",
+    "title": "The Eel",
+    "year": "1997"
   },
   "the eight diagram pole fighter|1984": {
     "imdbID": "tt0086606",
@@ -9539,6 +10145,18 @@
     "title": "The Furious",
     "year": "2026"
   },
+  "the further mis-adventures of cliff booth|2026": {
+    "imdbID": "tt36408401",
+    "source": "exact_year",
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": "2026"
+  },
+  "the gallerist|2026": {
+    "imdbID": "tt34382912",
+    "source": "exact_year",
+    "title": "The Gallerist",
+    "year": "2026"
+  },
   "the general|1927": {
     "imdbID": "tt0017925",
     "source": "exact",
@@ -9556,6 +10174,12 @@
     "source": "exact_year",
     "title": "The Ghost in the Invisible Bikini",
     "year": "1966"
+  },
+  "the girls|1962": {
+    "imdbID": "tt0134614",
+    "source": "exact",
+    "title": "The Girls",
+    "year": "1962"
   },
   "the gloria of your imagination|2025": {
     "imdbID": "tt36687029",
@@ -9586,6 +10210,12 @@
     "source": "exact",
     "title": "The Gold Rush",
     "year": "1925"
+  },
+  "the golem|1920": {
+    "imdbID": "tt0011237",
+    "source": "exact_year",
+    "title": "The Golem",
+    "year": "1920"
   },
   "the good the bad and the ugly|1967": {
     "imdbID": "tt0060196",
@@ -9641,6 +10271,12 @@
     "title": "The Green Room",
     "year": "1978"
   },
+  "the grinch|2018": {
+    "imdbID": "tt2709692",
+    "source": "exact_year",
+    "title": "The Grinch",
+    "year": "2018"
+  },
   "the handmaiden|2016": {
     "imdbID": "tt4016934",
     "source": "exact_year",
@@ -9695,11 +10331,23 @@
     "title": "The Heiress",
     "year": "1949"
   },
+  "the history of concrete|2026": {
+    "imdbID": "tt39150234",
+    "source": "exact_year",
+    "title": "The History of Concrete",
+    "year": "2026"
+  },
   "the hole|2001": {
     "imdbID": "tt0242527",
     "source": "exact",
     "title": "The Hole",
     "year": "2001"
+  },
+  "the holiday|2006": {
+    "imdbID": "tt0457939",
+    "source": "search",
+    "title": "The Holiday",
+    "year": "2006"
   },
   "the holy mountain|1975": {
     "imdbID": "tt0071615",
@@ -9773,6 +10421,12 @@
     "title": "The Hunger Games: Mockingjay - Part 2",
     "year": "2015"
   },
+  "the hunger games: sunrise on the reaping|2026": {
+    "imdbID": "tt32558705",
+    "source": "exact_year",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": "2026"
+  },
   "the hunger games|2012": {
     "imdbID": "tt1392170",
     "source": "exact_year",
@@ -9832,6 +10486,12 @@
     "source": "exact",
     "title": "The Innkeepers",
     "year": "2011"
+  },
+  "the insect woman|1963": {
+    "imdbID": "tt0057363",
+    "source": "exact_year",
+    "title": "The Insect Woman",
+    "year": "1963"
   },
   "the insider|1999": {
     "imdbID": "tt0140352",
@@ -10012,6 +10672,12 @@
     "source": "exact_year",
     "title": "The Long Goodbye",
     "year": "1973"
+  },
+  "the long riders|1980": {
+    "imdbID": "tt0081071",
+    "source": "exact_year",
+    "title": "The Long Riders",
+    "year": "1980"
   },
   "the lord of the rings: the fellowship of the ring|2001": {
     "imdbID": "tt0120737",
@@ -10211,6 +10877,12 @@
     "title": "The Name of the Rose",
     "year": "1986"
   },
+  "the napa boys|2026": {
+    "imdbID": "tt37532179",
+    "source": "exact_year",
+    "title": "The Napa Boys",
+    "year": "2026"
+  },
   "the narrow margin|1952": {
     "imdbID": "tt0044954",
     "source": "exact_year",
@@ -10271,10 +10943,22 @@
     "title": "The Odyssey",
     "year": "2016"
   },
+  "the odyssey|2026": {
+    "imdbID": "tt33764258",
+    "source": "override",
+    "title": "The Odyssey",
+    "year": "2026"
+  },
   "the oldest person in the world|2026": {
     "imdbID": "tt39032797",
     "source": "exact_year",
     "title": "The Oldest Person in the World",
+    "year": "2026"
+  },
+  "the only living pickpocket in new york|2026": {
+    "imdbID": "tt36482679",
+    "source": "exact_year",
+    "title": "The Only Living Pickpocket in New York",
     "year": "2026"
   },
   "the only living pickpocket in|2026": {
@@ -10373,17 +11057,35 @@
     "title": "The Piano",
     "year": "1994"
   },
+  "the pink panther|1964": {
+    "imdbID": "tt0057413",
+    "source": "exact_year",
+    "title": "The Pink Panther",
+    "year": "1964"
+  },
   "the pink panther|2006": {
     "imdbID": "tt0383216",
     "source": "exact_year",
     "title": "The Pink Panther",
     "year": "2006"
   },
+  "the polar express|2004": {
+    "imdbID": "tt0338348",
+    "source": "exact_year",
+    "title": "The Polar Express",
+    "year": "2004"
+  },
   "the pollen of flowers|1972": {
     "imdbID": "tt2171927",
     "source": "exact",
     "title": "The Pollen of Flowers",
     "year": "1972"
+  },
+  "the pornographers|1966": {
+    "imdbID": "tt0060560",
+    "source": "exact_year",
+    "title": "The Pornographers",
+    "year": "1966"
   },
   "the power of kangwon province|1998": {
     "imdbID": "tt0156906",
@@ -10396,6 +11098,12 @@
     "source": "exact",
     "title": "The Practice of Love",
     "year": "1985"
+  },
+  "the preacher’s wife|1996": {
+    "imdbID": "tt0117372",
+    "source": "exact_year",
+    "title": "The Preacher's Wife",
+    "year": "1996"
   },
   "the prestige|2006": {
     "imdbID": "tt0482571",
@@ -10643,6 +11351,12 @@
     "title": "The Seventh Seal",
     "year": "1957"
   },
+  "the shining|1980": {
+    "imdbID": "tt0081505",
+    "source": "exact_year",
+    "title": "The Shining",
+    "year": "1980"
+  },
   "the shooting|1966": {
     "imdbID": "tt0062262",
     "source": "exact",
@@ -10793,6 +11507,12 @@
     "title": "The Sun Never Sets",
     "year": "2026"
   },
+  "the sword in the stone|1964": {
+    "imdbID": "tt0057546",
+    "source": "exact_year",
+    "title": "The Sword in the Stone",
+    "year": "1964"
+  },
   "the taking of pelham 123|2009": {
     "imdbID": "tt1111422",
     "source": "exact",
@@ -10810,6 +11530,12 @@
     "source": "exact_year",
     "title": "The Taste of Tea",
     "year": "2004"
+  },
+  "the tempest|2010": {
+    "imdbID": "tt1274300",
+    "source": "exact_year",
+    "title": "The Tempest",
+    "year": "2010"
   },
   "the terminator|1984": {
     "imdbID": "tt0088247",
@@ -11002,6 +11728,12 @@
     "source": "exact",
     "title": "The Walker",
     "year": "2007"
+  },
+  "the warriors|1979": {
+    "imdbID": "tt0080120",
+    "source": "exact_year",
+    "title": "The Warriors",
+    "year": "1979"
   },
   "the way we were|1973": {
     "imdbID": "tt0070903",
@@ -11489,6 +12221,12 @@
     "title": "Tremors",
     "year": "1990"
   },
+  "trespass|1992": {
+    "imdbID": "tt0105636",
+    "source": "exact_year",
+    "title": "Trespass",
+    "year": "1992"
+  },
   "trial of hein|2026": {
     "imdbID": "tt33522697",
     "source": "exact",
@@ -11819,6 +12557,12 @@
     "title": "Vengeance Is Mine",
     "year": "1984"
   },
+  "vengeance is mine|2021": {
+    "imdbID": "tt11650226",
+    "source": "exact_year",
+    "title": "Vengeance Is Mine",
+    "year": "2021"
+  },
   "vera|2022": {
     "imdbID": "tt12802546",
     "source": "search",
@@ -11867,6 +12611,12 @@
     "title": "Vincere",
     "year": "2009"
   },
+  "violent night 2|2026": {
+    "imdbID": "tt32432428",
+    "source": "exact_year",
+    "title": "Violent Night 2",
+    "year": "2026"
+  },
   "violent saturday|1955": {
     "imdbID": "tt0048790",
     "source": "exact_year",
@@ -11903,6 +12653,12 @@
     "title": "My Voyage to Italy",
     "year": "1999"
   },
+  "vrushakarma|2026": {
+    "imdbID": "tt28666886",
+    "source": "exact_year",
+    "title": "Vrushakarma",
+    "year": "2026"
+  },
   "waitress!|1982": {
     "imdbID": "tt0083312",
     "source": "exact",
@@ -11938,6 +12694,12 @@
     "source": "exact",
     "title": "Walkabout",
     "year": "1971"
+  },
+  "wanda|1970": {
+    "imdbID": "tt0067961",
+    "source": "exact",
+    "title": "Wanda",
+    "year": "1970"
   },
   "war horse|2011": {
     "imdbID": "tt1568911",
@@ -11999,6 +12761,12 @@
     "title": "Werckmeister Harmonies",
     "year": "2000"
   },
+  "werwulf|2026": {
+    "imdbID": "tt35514120",
+    "source": "exact_year",
+    "title": "Werwulf",
+    "year": "2026"
+  },
   "westhampton|2025": {
     "imdbID": "tt8760450",
     "source": "exact_year",
@@ -12047,6 +12815,12 @@
     "title": "What's Up, Doc?",
     "year": "1972"
   },
+  "when harry met sally...|1989": {
+    "imdbID": "tt0098635",
+    "source": "exact_year",
+    "title": "When Harry Met Sally...",
+    "year": "1989"
+  },
   "when it was blue|2008": {
     "imdbID": "tt0968334",
     "source": "exact",
@@ -12082,6 +12856,12 @@
     "source": "exact",
     "title": "Whistle Stop",
     "year": "1946"
+  },
+  "white christmas|1954": {
+    "imdbID": "tt0047673",
+    "source": "exact_year",
+    "title": "White Christmas",
+    "year": "1954"
   },
   "white material|2009": {
     "imdbID": "tt1135952",
@@ -12160,6 +12940,12 @@
     "source": "exact_year",
     "title": "Wild Style",
     "year": "1982"
+  },
+  "wildwood|2026": {
+    "imdbID": "tt2056785",
+    "source": "exact_year",
+    "title": "Wildwood",
+    "year": "2026"
   },
   "willy wonka & the chocolate factory|2025": {
     "imdbID": "tt39292061",
@@ -12269,6 +13055,12 @@
     "title": "Yojimbo",
     "year": "1961"
   },
+  "you can see everything|2026": {
+    "imdbID": "tt45368240",
+    "source": "exact_year",
+    "title": "You Can See Everything",
+    "year": "2026"
+  },
   "you had to be there|2009": {
     "imdbID": "tt1538023",
     "source": "search",
@@ -12328,6 +13120,12 @@
     "source": "exact",
     "title": "Zachariah",
     "year": "1971"
+  },
+  "zegen|1987": {
+    "imdbID": "tt0094370",
+    "source": "exact_year",
+    "title": "Zegen",
+    "year": "1987"
   },
   "zidane: a 21st century portrait|2006": {
     "imdbID": "tt0478337",
