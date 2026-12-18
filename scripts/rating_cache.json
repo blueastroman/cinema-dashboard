@@ -995,6 +995,12 @@
     "title": "Bad Santa",
     "year": "2003"
   },
+  "bad things|2023": {
+    "imdbID": "tt27542845",
+    "source": "exact_year",
+    "title": "Bad Things",
+    "year": "2023"
+  },
   "bait|2025": {
     "imdbID": "tt33365145",
     "source": "exact_year",
@@ -1228,6 +1234,12 @@
     "source": "exact_year",
     "title": "Big Shark",
     "year": "2023"
+  },
+  "big trouble in little china|1986": {
+    "imdbID": "tt0090728",
+    "source": "exact",
+    "title": "Big Trouble in Little China",
+    "year": "1986"
   },
   "biker|2025": {
     "imdbID": "tt31593809",
@@ -2489,6 +2501,12 @@
     "title": "Death in Venice",
     "year": "1971"
   },
+  "death promise|1977": {
+    "imdbID": "tt0165214",
+    "source": "exact_year",
+    "title": "Death Promise",
+    "year": "1977"
+  },
   "death proof|2007": {
     "imdbID": "tt1028528",
     "source": "exact",
@@ -2632,6 +2650,12 @@
     "source": "exact_year",
     "title": "Diary of a Chambermaid",
     "year": "1964"
+  },
+  "diciannove|2024": {
+    "imdbID": "tt27706317",
+    "source": "exact",
+    "title": "Diciannove",
+    "year": "2024"
   },
   "die hard with a vengeance|1995": {
     "imdbID": "tt0112864",
@@ -2890,6 +2914,12 @@
     "source": "exact",
     "title": "Duck Soup",
     "year": "1933"
+  },
+  "dudes|1987": {
+    "imdbID": "tt0092933",
+    "source": "exact_year",
+    "title": "Dudes",
+    "year": "1987"
   },
   "dumplings|2004": {
     "imdbID": "tt0472458",
@@ -3395,6 +3425,12 @@
     "title": "Female Trouble",
     "year": "1974"
   },
+  "femme fatale|2002": {
+    "imdbID": "tt0280665",
+    "source": "exact",
+    "title": "Femme Fatale",
+    "year": "2002"
+  },
   "fences|2016": {
     "imdbID": "tt2671706",
     "source": "exact_year",
@@ -3736,6 +3772,12 @@
     "source": "exact_year",
     "title": "Gamer Girls",
     "year": "2025"
+  },
+  "games|1967": {
+    "imdbID": "tt0061696",
+    "source": "exact_year",
+    "title": "Games",
+    "year": "1967"
   },
   "game|2026": {
     "imdbID": "tt35039939",
@@ -4697,6 +4739,12 @@
     "title": "I Am Not Your Negro",
     "year": "2016"
   },
+  "i can no longer hear guitar|1991": {
+    "imdbID": "tt0102137",
+    "source": "search",
+    "title": "I Can No Longer Hear the Guitar",
+    "year": "1991"
+  },
   "i have graduated|1992": {
     "imdbID": "tt4370650",
     "source": "exact",
@@ -4834,6 +4882,12 @@
     "source": "exact_year",
     "title": "In the Mouth",
     "year": "2025"
+  },
+  "in the realm of the senses|1977": {
+    "imdbID": "tt0074102",
+    "source": "exact",
+    "title": "In the Realm of the Senses",
+    "year": "1977"
   },
   "in transit|2026": {
     "imdbID": "tt21275854",
@@ -5159,6 +5213,12 @@
     "title": "Johnny Handsome",
     "year": "1989"
   },
+  "joie de vivre|2026": {
+    "imdbID": "tt43704232",
+    "source": "exact",
+    "title": "Joie de vivre",
+    "year": "2026"
+  },
   "jonah who will be 25 in the year 2000|1976": {
     "imdbID": "tt0074718",
     "source": "exact",
@@ -5371,7 +5431,7 @@
   },
   "la belle noiseuse|1991": {
     "imdbID": "tt0101428",
-    "source": "exact_year",
+    "source": "exact",
     "title": "La belle noiseuse",
     "year": "1991"
   },
@@ -5659,7 +5719,7 @@
   },
   "little fugitive|1953": {
     "imdbID": "tt0046004",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Little Fugitive",
     "year": "1953"
   },
@@ -6043,7 +6103,7 @@
   },
   "marnie|1964": {
     "imdbID": "tt0058329",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Marnie",
     "year": "1964"
   },
@@ -6070,6 +6130,12 @@
     "source": "exact_year",
     "title": "Martin Eden",
     "year": "2019"
+  },
+  "martin|2024": {
+    "imdbID": "tt15334030",
+    "source": "exact",
+    "title": "Martin",
+    "year": "2024"
   },
   "maîtres anciens – comédie|2022": {
     "imdbID": "tt18232486",
@@ -6112,6 +6178,12 @@
     "source": "exact",
     "title": "Meishi Street",
     "year": "2006"
+  },
+  "melvin and howard|1980": {
+    "imdbID": "tt0081150",
+    "source": "exact",
+    "title": "Melvin and Howard",
+    "year": "1980"
   },
   "memento|2001": {
     "imdbID": "tt0209144",
@@ -6677,6 +6749,12 @@
     "title": "Nelly & Monsieur Arnaud",
     "year": "1995"
   },
+  "nemesis|1993": {
+    "imdbID": "tt0107668",
+    "source": "exact_year",
+    "title": "Nemesis",
+    "year": "1993"
+  },
   "neon genesis evangelion: death & rebirth|1997": {
     "imdbID": "tt0169880",
     "source": "exact_year",
@@ -7078,6 +7156,12 @@
     "source": "exact",
     "title": "One More Time",
     "year": "2015"
+  },
+  "one plus one|2019": {
+    "imdbID": "tt7645122",
+    "source": "search",
+    "title": "Plus One",
+    "year": "2019"
   },
   "one spoon of chocolate|2026": {
     "imdbID": "tt32192973",
@@ -7624,6 +7708,12 @@
     "source": "exact",
     "title": "Portrait of a Lady on Fire",
     "year": "2020"
+  },
+  "portrait of jason|1967": {
+    "imdbID": "tt0062144",
+    "source": "exact",
+    "title": "Portrait of Jason",
+    "year": "1967"
   },
   "possessions": {
     "imdbID": "tt3080074",
@@ -8452,6 +8542,12 @@
     "source": "exact_year",
     "title": "Seventeen World Tour (New_)",
     "year": "2026"
+  },
+  "sex is comedy|2002": {
+    "imdbID": "tt0304678",
+    "source": "exact",
+    "title": "Sex Is Comedy",
+    "year": "2002"
   },
   "sex wish|1976": {
     "imdbID": "tt0158940",
@@ -10768,6 +10864,12 @@
     "source": "exact",
     "title": "The Man Who Shot Liberty Valance",
     "year": "1962"
+  },
+  "the man with a shotgun|1961": {
+    "imdbID": "tt0055404",
+    "source": "exact",
+    "title": "The Man with a Shotgun",
+    "year": "1961"
   },
   "the manchurian candidate|2004": {
     "imdbID": "tt0368008",
@@ -13120,6 +13222,12 @@
     "source": "exact",
     "title": "Your Name.",
     "year": "2016"
+  },
+  "youth (spring)|2023": {
+    "imdbID": "tt8469104",
+    "source": "exact",
+    "title": "Youth (Spring)",
+    "year": "2023"
   },
   "youth without youth|2007": {
     "imdbID": "tt0481797",
