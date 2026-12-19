@@ -1067,6 +1067,12 @@
     "title": "Basic Instinct",
     "year": "1992"
   },
+  "basic|2003": {
+    "imdbID": "tt0264395",
+    "source": "exact",
+    "title": "Basic",
+    "year": "2003"
+  },
   "batman returns|1992": {
     "imdbID": "tt0103776",
     "source": "exact_year",
@@ -2387,6 +2393,12 @@
     "title": "Dacoit: A Love Story",
     "year": "2025"
   },
+  "dada|2023": {
+    "imdbID": "tt25405130",
+    "source": "exact",
+    "title": "Dada",
+    "year": "2023"
+  },
   "danton|1983": {
     "imdbID": "tt0083789",
     "source": "exact_year",
@@ -2819,6 +2831,12 @@
     "title": "Double Indemnity",
     "year": "1944"
   },
+  "downtown 81|2001": {
+    "imdbID": "tt0208993",
+    "source": "exact",
+    "title": "Downtown 81",
+    "year": "2001"
+  },
   "dr jack|1922": {
     "imdbID": "tt0013075",
     "source": "exact",
@@ -3094,6 +3112,12 @@
     "source": "exact",
     "title": "Electra, My Love",
     "year": "1974"
+  },
+  "elena|2011": {
+    "imdbID": "tt1925421",
+    "source": "exact",
+    "title": "Elena",
+    "year": "2011"
   },
   "elephant|2003": {
     "imdbID": "tt0363589",
@@ -5861,6 +5885,12 @@
     "title": "Love of Your Life",
     "year": "2026"
   },
+  "loveless|2017": {
+    "imdbID": "tt6304162",
+    "source": "exact",
+    "title": "Loveless",
+    "year": "2017"
+  },
   "lucid|2026": {
     "imdbID": "tt33306263",
     "source": "exact_year",
@@ -7973,6 +8003,12 @@
     "title": "Ranabaali",
     "year": "2026"
   },
+  "ran|1985": {
+    "imdbID": "tt0089881",
+    "source": "exact",
+    "title": "Ran",
+    "year": "1985"
+  },
   "rashomon|1950": {
     "imdbID": "tt0042876",
     "source": "exact_year",
@@ -9593,6 +9629,12 @@
     "title": "The Ballad of Narayama",
     "year": "1983"
   },
+  "the banishment|2018": {
+    "imdbID": "tt0488905",
+    "source": "exact",
+    "title": "The Banishment",
+    "year": "2018"
+  },
   "the beach|2000": {
     "imdbID": "tt0163978",
     "source": "exact",
@@ -9934,6 +9976,12 @@
     "source": "exact",
     "title": "The Dagger of Kamui",
     "year": "1985"
+  },
+  "the damned|1969": {
+    "imdbID": "tt0064118",
+    "source": "exact",
+    "title": "The Damned",
+    "year": "1969"
   },
   "the darjeeling limited|2007": {
     "imdbID": "tt0838221",
@@ -10309,7 +10357,7 @@
   },
   "the godfather|1972": {
     "imdbID": "tt0068646",
-    "source": "exact_year",
+    "source": "exact",
     "title": "The Godfather",
     "year": "1972"
   },
@@ -10642,6 +10690,12 @@
     "source": "exact",
     "title": "The Killing of a Sacred Deer",
     "year": "2017"
+  },
+  "the king and the mockingbird|1980": {
+    "imdbID": "tt0079820",
+    "source": "exact",
+    "title": "The King and the Mockingbird",
+    "year": "1980"
   },
   "the king of kings|2025": {
     "imdbID": "tt7967302",
@@ -12743,6 +12797,12 @@
     "title": "Virgina",
     "year": "1991"
   },
+  "viridiana|1962": {
+    "imdbID": "tt0055601",
+    "source": "exact",
+    "title": "Viridiana",
+    "year": "1962"
+  },
   "viva italia!|1977": {
     "imdbID": "tt0078012",
     "source": "exact",
@@ -12754,6 +12814,12 @@
     "source": "exact_year",
     "title": "Vive L'Amour",
     "year": "1994"
+  },
+  "vive l'amour|1996": {
+    "imdbID": "tt0109066",
+    "source": "exact",
+    "title": "Vive L'Amour",
+    "year": "1996"
   },
   "volver|2006": {
     "imdbID": "tt0887791",
@@ -13126,6 +13192,12 @@
     "source": "exact",
     "title": "Women on the Verge of a Nervous Breakdown",
     "year": "1988"
+  },
+  "written on the wind|1956": {
+    "imdbID": "tt0049966",
+    "source": "exact",
+    "title": "Written on the Wind",
+    "year": "1956"
   },
   "wto/99|2025": {
     "imdbID": "tt35670909",
