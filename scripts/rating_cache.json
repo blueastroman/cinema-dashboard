@@ -167,6 +167,12 @@
     "title": "A Bronx Tale",
     "year": "1993"
   },
+  "a christmas story|2025": {
+    "imdbID": "tt29010529",
+    "source": "exact_year",
+    "title": "Stargate: A Christmas Story",
+    "year": "2025"
+  },
   "a clockwork orange|1972": {
     "imdbID": "tt0066921",
     "source": "exact",
@@ -5200,6 +5206,12 @@
     "source": "exact",
     "title": "Jin-Roh: The Wolf Brigade",
     "year": "1999"
+  },
+  "jingle all the way|1996": {
+    "imdbID": "tt0116705",
+    "source": "exact",
+    "title": "Jingle All the Way",
+    "year": "1996"
   },
   "jinsei|2026": {
     "imdbID": "tt36639420",
@@ -10501,7 +10513,7 @@
   },
   "the holiday|2006": {
     "imdbID": "tt0457939",
-    "source": "search",
+    "source": "exact",
     "title": "The Holiday",
     "year": "2006"
   },
@@ -12567,6 +12579,12 @@
     "imdbID": "tt47660488",
     "source": "exact_year",
     "title": "UFC 334: Gane vs. Hokit",
+    "year": "2026"
+  },
+  "ugly cry|2026": {
+    "imdbID": "tt37370006",
+    "source": "exact_year",
+    "title": "Ugly Cry",
     "year": "2026"
   },
   "ulysses' gaze|1995": {
