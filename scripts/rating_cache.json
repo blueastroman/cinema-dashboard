@@ -5473,7 +5473,7 @@
   },
   "la bola negra|2026": {
     "imdbID": "tt35511966",
-    "source": "exact_year",
+    "source": "exact",
     "title": "La bola negra",
     "year": "2026"
   },
@@ -6323,6 +6323,12 @@
     "title": "Mimosas",
     "year": "2016"
   },
+  "mind game|2021": {
+    "imdbID": "tt0452039",
+    "source": "exact",
+    "title": "Mind Game",
+    "year": "2021"
+  },
   "minions & monsters|2026": {
     "imdbID": "tt32890033",
     "source": "exact_year",
@@ -6724,6 +6730,12 @@
     "source": "exact",
     "title": "National Theatre Live: Golden Boy",
     "year": "2026"
+  },
+  "national theatre live: hay fever|2027": {
+    "imdbID": "tt50538724",
+    "source": "exact",
+    "title": "National Theatre Live: Hay Fever",
+    "year": "2027"
   },
   "national theatre live: inter alia|2025": {
     "imdbID": "tt36364878",
@@ -10115,6 +10127,12 @@
     "title": "The Discreet Charm of the Bourgeoisie",
     "year": "1972"
   },
+  "the doll|1920": {
+    "imdbID": "tt0010600",
+    "source": "exact_year",
+    "title": "The Doll",
+    "year": "1920"
+  },
   "the doors|1991": {
     "imdbID": "tt0101761",
     "source": "exact_year",
@@ -13336,6 +13354,12 @@
     "source": "exact_year",
     "title": "Zegen",
     "year": "1987"
+  },
+  "zero a.d.: the birth of christ|2026": {
+    "imdbID": "tt34491649",
+    "source": "exact_year",
+    "title": "Zero A.D.: The Birth of Christ",
+    "year": "2026"
   },
   "zidane: a 21st century portrait|2006": {
     "imdbID": "tt0478337",
