@@ -7547,6 +7547,12 @@
     "title": "Peking Opera Blues",
     "year": "1986"
   },
+  "pendulum|1969": {
+    "imdbID": "tt0064797",
+    "source": "exact",
+    "title": "Pendulum",
+    "year": "1969"
+  },
   "peppermint candy|1999": {
     "imdbID": "tt0247613",
     "source": "exact_year",
@@ -8104,6 +8110,12 @@
     "source": "exact",
     "title": "Reality Bites",
     "year": "1994"
+  },
+  "reality|2023": {
+    "imdbID": "tt24068064",
+    "source": "exact",
+    "title": "Reality",
+    "year": "2023"
   },
   "rear window|1954": {
     "imdbID": "tt0047396",
@@ -12628,6 +12640,12 @@
     "source": "exact",
     "title": "Ulysses' Gaze",
     "year": "1995"
+  },
+  "un flic|1947": {
+    "imdbID": "tt0194483",
+    "source": "search",
+    "title": "Un flic",
+    "year": "1947"
   },
   "uncut gems|2019": {
     "imdbID": "tt5727208",
