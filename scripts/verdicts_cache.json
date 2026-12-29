@@ -912,7 +912,11 @@
   "tt0808279": {
     "verdict": "SKIP",
     "reason": "The original Austrian version is superior and available streaming. Haneke's shot-for-shot English remake adds nothing to justify the theater trip.",
-    "generated_at": "2026-05-08T17:04:54.488592"
+    "generated_at": "2026-12-29T19:45:00.994011",
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "2026-09-29-grounded-short-reviews",
+    "cache_schema_version": 2,
+    "source_hash": "da31e6c5764d2fbac86c607a15c288e71c2f108562d74071561f706586322405"
   },
   "tt31170218": {
     "verdict": "SKIP",
