@@ -3505,7 +3505,7 @@
   },
   "filipiñana|2026": {
     "imdbID": "tt29512008",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Filipiñana",
     "year": "2026"
   },
@@ -3784,6 +3784,12 @@
     "source": "exact_year",
     "title": "Funny Games",
     "year": "2007"
+  },
+  "funny games|2008": {
+    "imdbID": "tt0808279",
+    "source": "exact",
+    "title": "Funny Games",
+    "year": "2008"
   },
   "fuori|2025": {
     "imdbID": "tt34768402",
@@ -5285,12 +5291,6 @@
     "title": "Jonah Who Will Be 25 in the Year 2000",
     "year": "1976"
   },
-  "josephine|1978": {
-    "imdbID": "tt0078840",
-    "source": "exact_year",
-    "title": "Josephine",
-    "year": "1978"
-  },
   "journey to the beginning of time|1955": {
     "imdbID": "tt0047930",
     "source": "exact",
@@ -5422,6 +5422,12 @@
     "source": "exact",
     "title": "Knock Off",
     "year": "1998"
+  },
+  "kohlhiesel's daughters|1920": {
+    "imdbID": "tt0011371",
+    "source": "exact_year",
+    "title": "Kohlhiesel's Daughters",
+    "year": "1920"
   },
   "kong qiang|2026": {
     "imdbID": "tt38775487",
@@ -12520,6 +12526,12 @@
     "source": "exact",
     "title": "Tron",
     "year": "1982"
+  },
+  "trouble every day|2001": {
+    "imdbID": "tt0204700",
+    "source": "exact",
+    "title": "Trouble Every Day",
+    "year": "2001"
   },
   "trouble in paradise|1932": {
     "imdbID": "tt0023622",
