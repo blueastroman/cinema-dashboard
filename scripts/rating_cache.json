@@ -1081,7 +1081,7 @@
   },
   "basic instinct|1992": {
     "imdbID": "tt0103772",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Basic Instinct",
     "year": "1992"
   },
@@ -1390,12 +1390,6 @@
     "source": "exact",
     "title": "Blade Runner 2049",
     "year": "2017"
-  },
-  "blade runner: the final cut|2018": {
-    "imdbID": "tt24742930",
-    "source": "exact",
-    "title": "Blade Runner: The Final Cut (2007)",
-    "year": "2018"
   },
   "blades of glory|2007": {
     "imdbID": "tt0445934",
@@ -2147,6 +2141,12 @@
     "title": "Cobweb",
     "year": "2023"
   },
+  "cocktail|1988": {
+    "imdbID": "tt0094889",
+    "source": "exact",
+    "title": "Cocktail",
+    "year": "1988"
+  },
   "cocoon|1985": {
     "imdbID": "tt0088933",
     "source": "exact_year",
@@ -2386,6 +2386,12 @@
     "source": "exact",
     "title": "Curse of the Demon",
     "year": "1957"
+  },
+  "curse of the golden flower|2007": {
+    "imdbID": "tt0473444",
+    "source": "exact",
+    "title": "Curse of the Golden Flower",
+    "year": "2007"
   },
   "cyclone|1987": {
     "imdbID": "tt0092812",
@@ -2763,12 +2769,6 @@
     "imdbID": "tt10954718",
     "source": "exact_year",
     "title": "Dog Man",
-    "year": "2025"
-  },
-  "dog of god|2025": {
-    "imdbID": "tt33738802",
-    "source": "exact_year",
-    "title": "Dog of God / Dieva suns",
     "year": "2025"
   },
   "dog star man|1964": {
@@ -3197,12 +3197,6 @@
     "title": "End of the Century: The Story of the Ramones",
     "year": "2003"
   },
-  "endless desire|1958": {
-    "imdbID": "tt0051704",
-    "source": "exact_year",
-    "title": "Endless Desire",
-    "year": "1958"
-  },
   "ene repeat|2026": {
     "imdbID": "tt37501891",
     "source": "exact_year",
@@ -3502,12 +3496,6 @@
     "source": "exact",
     "title": "Fight Club",
     "year": "1999"
-  },
-  "filipiñana|2026": {
-    "imdbID": "tt29512008",
-    "source": "exact",
-    "title": "Filipiñana",
-    "year": "2026"
   },
   "final fantasy: the spirits within|2001": {
     "imdbID": "tt0173840",
@@ -3946,6 +3934,12 @@
     "source": "exact",
     "title": "Ghosts of Mars",
     "year": "2001"
+  },
+  "giant|1956": {
+    "imdbID": "tt0049261",
+    "source": "exact",
+    "title": "Giant",
+    "year": "1956"
   },
   "ginger snaps|2000": {
     "imdbID": "tt0210070",
@@ -4793,6 +4787,12 @@
     "title": "Hunting Matthew Nichols",
     "year": "2024"
   },
+  "hurricanna|2026": {
+    "imdbID": "tt18068772",
+    "source": "exact_year",
+    "title": "Hurricanna",
+    "year": "2026"
+  },
   "i am not your negro|2016": {
     "imdbID": "tt5804038",
     "source": "exact_year",
@@ -4894,12 +4894,6 @@
     "source": "exact",
     "title": "Ikiru",
     "year": "1956"
-  },
-  "il posto|1961": {
-    "imdbID": "tt0055320",
-    "source": "exact_year",
-    "title": "Il posto",
-    "year": "1961"
   },
   "images|1972": {
     "imdbID": "tt0068732",
@@ -5057,6 +5051,12 @@
     "title": "Iphigenia",
     "year": "1977"
   },
+  "irandu vaanam|2026": {
+    "imdbID": "tt26439541",
+    "source": "exact_year",
+    "title": "Irandu Vaanam",
+    "year": "2026"
+  },
   "iron boy|2016": {
     "imdbID": "tt5925724",
     "source": "exact",
@@ -5095,7 +5095,7 @@
   },
   "ishtar|1987": {
     "imdbID": "tt0093278",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Ishtar",
     "year": "1987"
   },
@@ -5752,12 +5752,6 @@
     "source": "exact",
     "title": "Lightning Bug",
     "year": "2004"
-  },
-  "lights of night|2017": {
-    "imdbID": "tt32394716",
-    "source": "search",
-    "title": "Lights of Last Night",
-    "year": "2017"
   },
   "linda linda linda|2005": {
     "imdbID": "tt0468795",
@@ -6713,6 +6707,12 @@
     "title": "My Undesirable Friends: Part II - Exile",
     "year": "2026"
   },
+  "mysaa|2026": {
+    "imdbID": "tt37454145",
+    "source": "exact_year",
+    "title": "Mysaa",
+    "year": "2026"
+  },
   "mysterious skin )|2004": {
     "imdbID": "tt0370986",
     "source": "exact_year",
@@ -6766,12 +6766,6 @@
     "source": "exact",
     "title": "National Theatre Live: Golden Boy",
     "year": "2026"
-  },
-  "national theatre live: hay fever|2027": {
-    "imdbID": "tt50538724",
-    "source": "exact",
-    "title": "National Theatre Live: Hay Fever",
-    "year": "2027"
   },
   "national theatre live: inter alia|2025": {
     "imdbID": "tt36364878",
@@ -7222,6 +7216,12 @@
     "source": "exact",
     "title": "One from the Heart: Reprise",
     "year": "2024"
+  },
+  "one from the heart|1981": {
+    "imdbID": "tt0084445",
+    "source": "exact",
+    "title": "One from the Heart",
+    "year": "1981"
   },
   "one hour with you|1932": {
     "imdbID": "tt0023303",
@@ -8188,12 +8188,6 @@
     "source": "exact",
     "title": "Redline",
     "year": "2010"
-  },
-  "remake|2003": {
-    "imdbID": "tt0334226",
-    "source": "exact",
-    "title": "Remake",
-    "year": "2003"
   },
   "remake|2026": {
     "imdbID": "tt37660544",
@@ -9262,6 +9256,12 @@
     "source": "exact_year",
     "title": "Strait-Jacket",
     "year": "1964"
+  },
+  "strange days|1995": {
+    "imdbID": "tt0114558",
+    "source": "exact",
+    "title": "Strange Days",
+    "year": "1995"
   },
   "strange river|2023": {
     "imdbID": "tt31712435",
@@ -10420,12 +10420,6 @@
     "source": "exact_year",
     "title": "The Ghost in the Invisible Bikini",
     "year": "1966"
-  },
-  "the girls|1962": {
-    "imdbID": "tt0134614",
-    "source": "exact",
-    "title": "The Girls",
-    "year": "1962"
   },
   "the gloria of your imagination|2025": {
     "imdbID": "tt36687029",
@@ -11903,6 +11897,12 @@
     "title": "The Trial of Alec Baldwin",
     "year": "2025"
   },
+  "the trial|1962": {
+    "imdbID": "tt0057427",
+    "source": "exact",
+    "title": "The Trial",
+    "year": "1962"
+  },
   "the triplets of belleville|2003": {
     "imdbID": "tt0286244",
     "source": "exact",
@@ -12047,11 +12047,11 @@
     "title": "The Witch Hunt",
     "year": "1981"
   },
-  "the wizard of oz|2025": {
-    "imdbID": "tt38084416",
-    "source": "exact_year",
-    "title": "The Wizard of Oz at Sphere",
-    "year": "2025"
+  "the wizard of oz|1939": {
+    "imdbID": "tt0032138",
+    "source": "search",
+    "title": "The Wizard of Oz",
+    "year": "1939"
   },
   "the wizard of the kremlin|2025": {
     "imdbID": "tt32386654",
@@ -13276,12 +13276,6 @@
     "source": "exact_year",
     "title": "Wolf Children",
     "year": "2012"
-  },
-  "wolf's hole|1987": {
-    "imdbID": "tt0090271",
-    "source": "exact",
-    "title": "Wolf's Hole",
-    "year": "1987"
   },
   "woman of fire|1971": {
     "imdbID": "tt0262415",
