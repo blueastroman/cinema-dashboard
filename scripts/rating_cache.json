@@ -3977,6 +3977,12 @@
     "title": "Giant",
     "year": "1956"
   },
+  "gimme shelter|1970": {
+    "imdbID": "tt0065780",
+    "source": "exact",
+    "title": "Gimme Shelter",
+    "year": "1970"
+  },
   "ginger snaps|2000": {
     "imdbID": "tt0210070",
     "source": "exact_year",
@@ -6190,6 +6196,12 @@
     "source": "exact_year",
     "title": "Manos: The Hands of Fate",
     "year": "1966"
+  },
+  "manson|1973": {
+    "imdbID": "tt0068918",
+    "source": "exact",
+    "title": "Manson",
+    "year": "1973"
   },
   "many wars ago|1970": {
     "imdbID": "tt0066511",
