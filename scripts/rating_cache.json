@@ -1295,6 +1295,12 @@
     "title": "Billy Joel: Tonight",
     "year": "1976"
   },
+  "billy knight|2024": {
+    "imdbID": "tt22379462",
+    "source": "exact",
+    "title": "Billy Knight",
+    "year": "2024"
+  },
   "billy liar|1963": {
     "imdbID": "tt0056868",
     "source": "exact_year",
@@ -1408,6 +1414,12 @@
     "source": "exact_year",
     "title": "Blast",
     "year": "2026"
+  },
+  "blood behind us|2025": {
+    "imdbID": "tt29928512",
+    "source": "exact",
+    "title": "Blood Behind Us",
+    "year": "2025"
   },
   "blood simple|1984": {
     "imdbID": "tt0086979",
@@ -5807,6 +5819,12 @@
     "title": "Light of Day",
     "year": "1987"
   },
+  "light pillar|2026": {
+    "imdbID": "tt32409947",
+    "source": "exact_year",
+    "title": "Light Pillar",
+    "year": "2026"
+  },
   "lightning bug|2004": {
     "imdbID": "tt0363768",
     "source": "exact",
@@ -6478,6 +6496,12 @@
     "source": "exact",
     "title": "Miroirs No. 3",
     "year": "2026"
+  },
+  "mishima: a life in four chapters|1985": {
+    "imdbID": "tt0089603",
+    "source": "exact",
+    "title": "Mishima: A Life in Four Chapters",
+    "year": "1985"
   },
   "miss representation: rise up|2026": {
     "imdbID": "tt41839344",
@@ -7919,6 +7943,12 @@
     "title": "Possible Love",
     "year": "2026"
   },
+  "power trip|2003": {
+    "imdbID": "tt0358647",
+    "source": "exact",
+    "title": "Power Trip",
+    "year": "2003"
+  },
   "power trip|2025": {
     "imdbID": "tt36334014",
     "source": "exact_year",
@@ -8323,7 +8353,7 @@
   },
   "repo! the genetic opera|2008": {
     "imdbID": "tt0963194",
-    "source": "exact_year",
+    "source": "exact",
     "title": "Repo! The Genetic Opera",
     "year": "2008"
   },
@@ -10126,6 +10156,12 @@
     "source": "exact_year",
     "title": "The Craft",
     "year": "1996"
+  },
+  "the crazies|2010": {
+    "imdbID": "tt0455407",
+    "source": "exact",
+    "title": "The Crazies",
+    "year": "2010"
   },
   "the creatures": {
     "imdbID": "tt37241413",
@@ -13024,6 +13060,12 @@
     "source": "exact",
     "title": "Viridiana",
     "year": "1962"
+  },
+  "visa - vintara saradaga|2026": {
+    "imdbID": "tt32029049",
+    "source": "exact_year",
+    "title": "VISA - Vintara Saradaga",
+    "year": "2026"
   },
   "viva italia!|1977": {
     "imdbID": "tt0078012",
